@@ -1,0 +1,2358 @@
+[
+  {
+    "class": "Application",
+    "file": "app/Models/Application.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "additional_servers",
+        "type": "belongsToMany"
+      },
+      {
+        "name": "additional_networks",
+        "type": "belongsToMany"
+      },
+      {
+        "name": "settings",
+        "type": "hasOne"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "nixpacks_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "railpack_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables_preview",
+        "type": "morphMany"
+      },
+      {
+        "name": "runtime_environment_variables_preview",
+        "type": "morphMany"
+      },
+      {
+        "name": "nixpacks_environment_variables_preview",
+        "type": "morphMany"
+      },
+      {
+        "name": "railpack_environment_variables_preview",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduled_tasks",
+        "type": "hasMany"
+      },
+      {
+        "name": "private_key",
+        "type": "belongsTo"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "previews",
+        "type": "hasMany"
+      },
+      {
+        "name": "deployment_queue",
+        "type": "hasMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "source",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [
+      "http_basic_auth_password",
+      "git_https_password",
+      "manual_webhook_secret_github",
+      "manual_webhook_secret_gitlab",
+      "manual_webhook_secret_bitbucket",
+      "manual_webhook_secret_gitea"
+    ],
+    "hidden": [
+      "http_basic_auth_password",
+      "git_https_password",
+      "manual_webhook_secret_github",
+      "manual_webhook_secret_gitlab",
+      "manual_webhook_secret_bitbucket",
+      "manual_webhook_secret_gitea",
+      "dockerfile",
+      "docker_compose",
+      "docker_compose_raw",
+      "custom_labels",
+      "domain_dns_statuses",
+      "domain_port_overrides"
+    ]
+  },
+  {
+    "class": "ApplicationDeploymentQueue",
+    "file": "app/Models/ApplicationDeploymentQueue.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "application",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": [
+      "logs",
+      "configuration_snapshot",
+      "configuration_diff"
+    ]
+  },
+  {
+    "class": "ApplicationPreview",
+    "file": "app/Models/ApplicationPreview.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "application",
+        "type": "belongsTo"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": [
+      "domain_port_overrides"
+    ]
+  },
+  {
+    "class": "ApplicationSetting",
+    "file": "app/Models/ApplicationSetting.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "application",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "AuditEvent",
+    "file": "app/Models/AuditEvent.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "BaseModel",
+    "file": "app/Models/BaseModel.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "CloudInitScript",
+    "file": "app/Models/CloudInitScript.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "script"
+    ],
+    "hidden": [
+      "script"
+    ]
+  },
+  {
+    "class": "CloudProviderToken",
+    "file": "app/Models/CloudProviderToken.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "servers",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [
+      "token"
+    ],
+    "hidden": [
+      "token"
+    ]
+  },
+  {
+    "class": "DatabaseBackupS3Replica",
+    "file": "app/Models/DatabaseBackupS3Replica.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "execution",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "DiscordNotificationSettings",
+    "file": "app/Models/DiscordNotificationSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "discord_webhook_url"
+    ],
+    "hidden": [
+      "discord_webhook_url"
+    ]
+  },
+  {
+    "class": "DnsProviderZone",
+    "file": "app/Models/DnsProviderZone.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "integrationToken",
+        "type": "belongsTo"
+      },
+      {
+        "name": "managedRecords",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "DockerCleanupExecution",
+    "file": "app/Models/DockerCleanupExecution.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "server",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "EmailNotificationSettings",
+    "file": "app/Models/EmailNotificationSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "smtp_from_address",
+      "smtp_from_name",
+      "smtp_recipients",
+      "smtp_host",
+      "smtp_username",
+      "smtp_password",
+      "resend_api_key",
+      "resend_from_address",
+      "resend_from_name"
+    ],
+    "hidden": [
+      "smtp_from_address",
+      "smtp_from_name",
+      "smtp_recipients",
+      "smtp_host",
+      "smtp_username",
+      "smtp_password",
+      "resend_api_key",
+      "resend_from_address",
+      "resend_from_name"
+    ]
+  },
+  {
+    "class": "Environment",
+    "file": "app/Models/Environment.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "environment_variables",
+        "type": "hasMany"
+      },
+      {
+        "name": "applications",
+        "type": "hasMany"
+      },
+      {
+        "name": "postgresqls",
+        "type": "hasMany"
+      },
+      {
+        "name": "redis",
+        "type": "hasMany"
+      },
+      {
+        "name": "mongodbs",
+        "type": "hasMany"
+      },
+      {
+        "name": "mysqls",
+        "type": "hasMany"
+      },
+      {
+        "name": "mariadbs",
+        "type": "hasMany"
+      },
+      {
+        "name": "keydbs",
+        "type": "hasMany"
+      },
+      {
+        "name": "dragonflies",
+        "type": "hasMany"
+      },
+      {
+        "name": "clickhouses",
+        "type": "hasMany"
+      },
+      {
+        "name": "sqlites",
+        "type": "hasMany"
+      },
+      {
+        "name": "project",
+        "type": "belongsTo"
+      },
+      {
+        "name": "services",
+        "type": "hasMany"
+      },
+      {
+        "name": "resourceLinks",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "EnvironmentVariable",
+    "file": "app/Models/EnvironmentVariable.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "service",
+        "type": "belongsTo"
+      },
+      {
+        "name": "resourceable",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [
+      "value"
+    ],
+    "hidden": [
+      "value",
+      "real_value",
+      "uses_legacy_escaping"
+    ]
+  },
+  {
+    "class": "GiteaApp",
+    "file": "app/Models/GiteaApp.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "applications",
+        "type": "morphMany"
+      },
+      {
+        "name": "privateKey",
+        "type": "belongsTo"
+      },
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "access_token",
+      "refresh_token",
+      "client_secret",
+      "webhook_secret"
+    ],
+    "hidden": [
+      "client_secret",
+      "access_token",
+      "refresh_token",
+      "webhook_secret"
+    ]
+  },
+  {
+    "class": "GithubApp",
+    "file": "app/Models/GithubApp.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "applications",
+        "type": "morphMany"
+      },
+      {
+        "name": "privateKey",
+        "type": "belongsTo"
+      },
+      {
+        "name": "runnerConfigs",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [
+      "client_secret",
+      "webhook_secret"
+    ],
+    "hidden": [
+      "client_secret",
+      "webhook_secret"
+    ]
+  },
+  {
+    "class": "GithubRunnerConfig",
+    "file": "app/Models/GithubRunnerConfig.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "server",
+        "type": "belongsTo"
+      },
+      {
+        "name": "githubApp",
+        "type": "belongsTo"
+      },
+      {
+        "name": "executions",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "GithubRunnerExecution",
+    "file": "app/Models/GithubRunnerExecution.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "githubApp",
+        "type": "belongsTo"
+      },
+      {
+        "name": "config",
+        "type": "belongsTo"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "GitlabApp",
+    "file": "app/Models/GitlabApp.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "applications",
+        "type": "morphMany"
+      },
+      {
+        "name": "privateKey",
+        "type": "belongsTo"
+      },
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "access_token",
+      "refresh_token",
+      "client_secret",
+      "app_secret"
+    ],
+    "hidden": [
+      "webhook_token",
+      "app_secret",
+      "client_secret",
+      "access_token",
+      "refresh_token"
+    ]
+  },
+  {
+    "class": "ImageSbom",
+    "file": "app/Models/ImageSbom.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "server",
+        "type": "belongsTo"
+      },
+      {
+        "name": "scans",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ImageScan",
+    "file": "app/Models/ImageScan.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "resource",
+        "type": "morphTo"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      },
+      {
+        "name": "sbom",
+        "type": "belongsTo"
+      },
+      {
+        "name": "deploymentQueue",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ImageScanIgnore",
+    "file": "app/Models/ImageScanIgnore.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "resource",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ImageScanNotificationState",
+    "file": "app/Models/ImageScanNotificationState.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "resource",
+        "type": "morphTo"
+      },
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ImageScanPolicy",
+    "file": "app/Models/ImageScanPolicy.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "scope",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "InstanceSettings",
+    "file": "app/Models/InstanceSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [
+      "smtp_from_address",
+      "smtp_from_name",
+      "notification_from_address",
+      "notification_from_name",
+      "smtp_recipients",
+      "smtp_host",
+      "smtp_username",
+      "smtp_password",
+      "resend_api_key",
+      "resend_from_address",
+      "resend_from_name",
+      "domain_connect_private_key",
+      "sentinel_token"
+    ],
+    "hidden": [
+      "smtp_from_address",
+      "smtp_from_name",
+      "notification_from_address",
+      "notification_from_name",
+      "smtp_recipients",
+      "smtp_host",
+      "smtp_username",
+      "smtp_password",
+      "resend_api_key",
+      "resend_from_address",
+      "resend_from_name",
+      "domain_connect_private_key",
+      "sentinel_token"
+    ]
+  },
+  {
+    "class": "IntegrationToken",
+    "file": "app/Models/IntegrationToken.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "secretManagerLinks",
+        "type": "hasMany"
+      },
+      {
+        "name": "dnsZones",
+        "type": "hasMany"
+      },
+      {
+        "name": "managedDnsRecords",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [
+      "token"
+    ],
+    "hidden": [
+      "token"
+    ]
+  },
+  {
+    "class": "LocalFileVolume",
+    "file": "app/Models/LocalFileVolume.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "resource",
+        "type": "morphTo"
+      },
+      {
+        "name": "service",
+        "type": "morphTo"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "fs_path",
+      "mount_path",
+      "content"
+    ],
+    "hidden": [
+      "content"
+    ]
+  },
+  {
+    "class": "LocalPersistentVolume",
+    "file": "app/Models/LocalPersistentVolume.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "resource",
+        "type": "morphTo"
+      },
+      {
+        "name": "application",
+        "type": "morphTo"
+      },
+      {
+        "name": "service",
+        "type": "morphTo"
+      },
+      {
+        "name": "database",
+        "type": "morphTo"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "standaloneSqlite",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ManagedDnsRecord",
+    "file": "app/Models/ManagedDnsRecord.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "zone",
+        "type": "belongsTo"
+      },
+      {
+        "name": "integrationToken",
+        "type": "belongsTo"
+      },
+      {
+        "name": "references",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ManagedDnsRecordReference",
+    "file": "app/Models/ManagedDnsRecordReference.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "record",
+        "type": "belongsTo"
+      },
+      {
+        "name": "resource",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "NotificationThrottle",
+    "file": "app/Models/NotificationThrottle.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "notifiable",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "OauthIdentity",
+    "file": "app/Models/OauthIdentity.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "user",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "OauthSetting",
+    "file": "app/Models/OauthSetting.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": [
+      "client_secret"
+    ]
+  },
+  {
+    "class": "PersonalAccessToken",
+    "file": "app/Models/PersonalAccessToken.php",
+    "parent": "SanctumPersonalAccessToken",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "PrivateKey",
+    "file": "app/Models/PrivateKey.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "servers",
+        "type": "hasMany"
+      },
+      {
+        "name": "applications",
+        "type": "hasMany"
+      },
+      {
+        "name": "githubApps",
+        "type": "hasMany"
+      },
+      {
+        "name": "gitlabApps",
+        "type": "hasMany"
+      },
+      {
+        "name": "giteaApps",
+        "type": "hasMany"
+      },
+      {
+        "name": "s3Storages",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [
+      "private_key"
+    ],
+    "hidden": [
+      "private_key"
+    ]
+  },
+  {
+    "class": "Project",
+    "file": "app/Models/Project.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "environment_variables",
+        "type": "hasMany"
+      },
+      {
+        "name": "environments",
+        "type": "hasMany"
+      },
+      {
+        "name": "settings",
+        "type": "hasOne"
+      },
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "services",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "applications",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "postgresqls",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "redis",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "keydbs",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "dragonflies",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "clickhouses",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "sqlites",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "mongodbs",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "mysqls",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "mariadbs",
+        "type": "hasManyThrough"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ProjectSetting",
+    "file": "app/Models/ProjectSetting.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "project",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "PushoverNotificationSettings",
+    "file": "app/Models/PushoverNotificationSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "pushover_user_key",
+      "pushover_api_token"
+    ],
+    "hidden": [
+      "pushover_user_key",
+      "pushover_api_token"
+    ]
+  },
+  {
+    "class": "ResourceLink",
+    "file": "app/Models/ResourceLink.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "source",
+        "type": "morphTo"
+      },
+      {
+        "name": "target",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "S3Storage",
+    "file": "app/Models/S3Storage.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "privateKey",
+        "type": "belongsTo"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "hasMany"
+      },
+      {
+        "name": "scheduledVolumeBackups",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [
+      "key",
+      "secret"
+    ],
+    "hidden": [
+      "key",
+      "secret"
+    ]
+  },
+  {
+    "class": "ScheduledDatabaseBackup",
+    "file": "app/Models/ScheduledDatabaseBackup.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "database",
+        "type": "morphTo"
+      },
+      {
+        "name": "latest_log",
+        "type": "hasOne"
+      },
+      {
+        "name": "s3",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3Storages",
+        "type": "belongsToMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledDatabaseBackupExecution",
+    "file": "app/Models/ScheduledDatabaseBackupExecution.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "scheduledDatabaseBackup",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3Replicas",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledJobDelivery",
+    "file": "app/Models/ScheduledJobDelivery.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledJobState",
+    "file": "app/Models/ScheduledJobState.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledTask",
+    "file": "app/Models/ScheduledTask.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "service",
+        "type": "belongsTo"
+      },
+      {
+        "name": "application",
+        "type": "belongsTo"
+      },
+      {
+        "name": "latest_log",
+        "type": "hasOne"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledTaskExecution",
+    "file": "app/Models/ScheduledTaskExecution.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "scheduledTask",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledVolumeBackup",
+    "file": "app/Models/ScheduledVolumeBackup.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "backupable",
+        "type": "morphTo"
+      },
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3Storages",
+        "type": "belongsToMany"
+      },
+      {
+        "name": "executions",
+        "type": "hasMany"
+      },
+      {
+        "name": "latestExecution",
+        "type": "hasOne"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ScheduledVolumeBackupExecution",
+    "file": "app/Models/ScheduledVolumeBackupExecution.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "scheduledVolumeBackup",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3Replicas",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "SecretManagerLink",
+    "file": "app/Models/SecretManagerLink.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "resourceable",
+        "type": "morphTo"
+      },
+      {
+        "name": "integrationToken",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "Server",
+    "file": "app/Models/Server.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "settings",
+        "type": "hasOne"
+      },
+      {
+        "name": "imageScans",
+        "type": "hasMany"
+      },
+      {
+        "name": "imageSboms",
+        "type": "hasMany"
+      },
+      {
+        "name": "hostScan",
+        "type": "hasOne"
+      },
+      {
+        "name": "dockerCleanupExecutions",
+        "type": "hasMany"
+      },
+      {
+        "name": "services",
+        "type": "hasMany"
+      },
+      {
+        "name": "githubRunnerConfig",
+        "type": "hasOne"
+      },
+      {
+        "name": "githubRunnerExecutions",
+        "type": "hasMany"
+      },
+      {
+        "name": "standaloneDockers",
+        "type": "hasMany"
+      },
+      {
+        "name": "swarmDockers",
+        "type": "hasMany"
+      },
+      {
+        "name": "privateKey",
+        "type": "belongsTo"
+      },
+      {
+        "name": "cloudProviderToken",
+        "type": "belongsTo"
+      },
+      {
+        "name": "notificationThrottles",
+        "type": "morphMany"
+      },
+      {
+        "name": "sslCertificates",
+        "type": "hasMany"
+      },
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "environment_variables",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [
+      "logdrain_axiom_api_key",
+      "logdrain_newrelic_license_key"
+    ],
+    "hidden": [
+      "logdrain_axiom_api_key",
+      "logdrain_newrelic_license_key",
+      "proxy_error_page"
+    ]
+  },
+  {
+    "class": "ServerHostScan",
+    "file": "app/Models/ServerHostScan.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "server",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ServerSetting",
+    "file": "app/Models/ServerSetting.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "server",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "sentinel_token",
+      "geoip_maxmind_license_key",
+      "logdrain_custom_config"
+    ],
+    "hidden": [
+      "is_build_server",
+      "sentinel_token",
+      "sentinel_custom_url",
+      "logdrain_newrelic_license_key",
+      "logdrain_axiom_api_key",
+      "logdrain_custom_config",
+      "logdrain_custom_config_parser",
+      "geoip_maxmind_license_key"
+    ]
+  },
+  {
+    "class": "Service",
+    "file": "app/Models/Service.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "applications",
+        "type": "hasMany"
+      },
+      {
+        "name": "databases",
+        "type": "hasMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      },
+      {
+        "name": "scheduled_tasks",
+        "type": "hasMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "ServiceApplication",
+    "file": "app/Models/ServiceApplication.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "service",
+        "type": "belongsTo"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": [
+      "domain_dns_statuses",
+      "domain_port_overrides"
+    ]
+  },
+  {
+    "class": "ServiceDatabase",
+    "file": "app/Models/ServiceDatabase.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "service",
+        "type": "belongsTo"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "SharedEnvironmentVariable",
+    "file": "app/Models/SharedEnvironmentVariable.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      },
+      {
+        "name": "project",
+        "type": "belongsTo"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "value"
+    ],
+    "hidden": [
+      "value"
+    ]
+  },
+  {
+    "class": "SlackNotificationSettings",
+    "file": "app/Models/SlackNotificationSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "slack_webhook_url"
+    ],
+    "hidden": [
+      "slack_webhook_url"
+    ]
+  },
+  {
+    "class": "SslCertificate",
+    "file": "app/Models/SslCertificate.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "application",
+        "type": "morphTo"
+      },
+      {
+        "name": "service",
+        "type": "morphTo"
+      },
+      {
+        "name": "database",
+        "type": "morphTo"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "ssl_certificate",
+      "ssl_private_key"
+    ],
+    "hidden": [
+      "ssl_private_key"
+    ]
+  },
+  {
+    "class": "StandaloneClickhouse",
+    "file": "app/Models/StandaloneClickhouse.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "clickhouse_admin_password"
+    ],
+    "hidden": [
+      "clickhouse_admin_password",
+      "internal_db_url",
+      "external_db_url"
+    ]
+  },
+  {
+    "class": "StandaloneDocker",
+    "file": "app/Models/StandaloneDocker.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "applications",
+        "type": "morphMany"
+      },
+      {
+        "name": "postgresqls",
+        "type": "morphMany"
+      },
+      {
+        "name": "redis",
+        "type": "morphMany"
+      },
+      {
+        "name": "mongodbs",
+        "type": "morphMany"
+      },
+      {
+        "name": "mysqls",
+        "type": "morphMany"
+      },
+      {
+        "name": "mariadbs",
+        "type": "morphMany"
+      },
+      {
+        "name": "keydbs",
+        "type": "morphMany"
+      },
+      {
+        "name": "dragonflies",
+        "type": "morphMany"
+      },
+      {
+        "name": "clickhouses",
+        "type": "morphMany"
+      },
+      {
+        "name": "sqlites",
+        "type": "morphMany"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      },
+      {
+        "name": "services",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "StandaloneDragonfly",
+    "file": "app/Models/StandaloneDragonfly.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "dragonfly_password"
+    ],
+    "hidden": [
+      "dragonfly_password",
+      "internal_db_url",
+      "external_db_url",
+      "legacy_password_quoting"
+    ]
+  },
+  {
+    "class": "StandaloneKeydb",
+    "file": "app/Models/StandaloneKeydb.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "keydb_password"
+    ],
+    "hidden": [
+      "keydb_password",
+      "internal_db_url",
+      "external_db_url",
+      "legacy_password_quoting"
+    ]
+  },
+  {
+    "class": "StandaloneMariadb",
+    "file": "app/Models/StandaloneMariadb.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "mariadb_password",
+      "mariadb_root_password"
+    ],
+    "hidden": [
+      "mariadb_password",
+      "mariadb_root_password",
+      "internal_db_url",
+      "external_db_url"
+    ]
+  },
+  {
+    "class": "StandaloneMongodb",
+    "file": "app/Models/StandaloneMongodb.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "mongo_initdb_root_password"
+    ],
+    "hidden": [
+      "mongo_initdb_root_password",
+      "internal_db_url",
+      "external_db_url"
+    ]
+  },
+  {
+    "class": "StandaloneMysql",
+    "file": "app/Models/StandaloneMysql.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "mysql_password",
+      "mysql_root_password"
+    ],
+    "hidden": [
+      "mysql_password",
+      "mysql_root_password",
+      "internal_db_url",
+      "external_db_url"
+    ]
+  },
+  {
+    "class": "StandalonePostgresql",
+    "file": "app/Models/StandalonePostgresql.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [
+      "postgres_password"
+    ],
+    "hidden": [
+      "postgres_password",
+      "init_scripts",
+      "internal_db_url",
+      "external_db_url"
+    ]
+  },
+  {
+    "class": "StandaloneRedis",
+    "file": "app/Models/StandaloneRedis.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": [
+      "redis_password",
+      "internal_db_url",
+      "external_db_url",
+      "legacy_password_quoting"
+    ]
+  },
+  {
+    "class": "StandaloneSqlite",
+    "file": "app/Models/StandaloneSqlite.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "sslCertificates",
+        "type": "morphMany"
+      },
+      {
+        "name": "environment",
+        "type": "belongsTo"
+      },
+      {
+        "name": "fileStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "destination",
+        "type": "morphTo"
+      },
+      {
+        "name": "environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "runtime_environment_variables",
+        "type": "morphMany"
+      },
+      {
+        "name": "persistentStorages",
+        "type": "morphMany"
+      },
+      {
+        "name": "connectedVolumes",
+        "type": "hasMany"
+      },
+      {
+        "name": "scheduledBackups",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "Star",
+    "file": "app/Models/Star.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "user",
+        "type": "belongsTo"
+      },
+      {
+        "name": "starrable",
+        "type": "morphTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "Subscription",
+    "file": "app/Models/Subscription.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "SwarmDocker",
+    "file": "app/Models/SwarmDocker.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "applications",
+        "type": "morphMany"
+      },
+      {
+        "name": "postgresqls",
+        "type": "morphMany"
+      },
+      {
+        "name": "redis",
+        "type": "morphMany"
+      },
+      {
+        "name": "keydbs",
+        "type": "morphMany"
+      },
+      {
+        "name": "dragonflies",
+        "type": "morphMany"
+      },
+      {
+        "name": "clickhouses",
+        "type": "morphMany"
+      },
+      {
+        "name": "sqlites",
+        "type": "morphMany"
+      },
+      {
+        "name": "mongodbs",
+        "type": "morphMany"
+      },
+      {
+        "name": "mysqls",
+        "type": "morphMany"
+      },
+      {
+        "name": "mariadbs",
+        "type": "morphMany"
+      },
+      {
+        "name": "server",
+        "type": "belongsTo"
+      },
+      {
+        "name": "services",
+        "type": "morphMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "Tag",
+    "file": "app/Models/Tag.php",
+    "parent": "BaseModel",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "Team",
+    "file": "app/Models/Team.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "environment_variables",
+        "type": "hasMany"
+      },
+      {
+        "name": "members",
+        "type": "belongsToMany"
+      },
+      {
+        "name": "subscription",
+        "type": "hasOne"
+      },
+      {
+        "name": "subscriptions",
+        "type": "hasMany"
+      },
+      {
+        "name": "applications",
+        "type": "hasManyThrough"
+      },
+      {
+        "name": "invitations",
+        "type": "hasMany"
+      },
+      {
+        "name": "projects",
+        "type": "hasMany"
+      },
+      {
+        "name": "servers",
+        "type": "hasMany"
+      },
+      {
+        "name": "privateKeys",
+        "type": "hasMany"
+      },
+      {
+        "name": "cloudProviderTokens",
+        "type": "hasMany"
+      },
+      {
+        "name": "integrationTokens",
+        "type": "hasMany"
+      },
+      {
+        "name": "s3s",
+        "type": "hasMany"
+      },
+      {
+        "name": "emailNotificationSettings",
+        "type": "hasOne"
+      },
+      {
+        "name": "discordNotificationSettings",
+        "type": "hasOne"
+      },
+      {
+        "name": "telegramNotificationSettings",
+        "type": "hasOne"
+      },
+      {
+        "name": "slackNotificationSettings",
+        "type": "hasOne"
+      },
+      {
+        "name": "pushoverNotificationSettings",
+        "type": "hasOne"
+      },
+      {
+        "name": "webhookNotificationSettings",
+        "type": "hasOne"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "TeamInvitation",
+    "file": "app/Models/TeamInvitation.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "link"
+    ],
+    "hidden": []
+  },
+  {
+    "class": "TelegramNotificationSettings",
+    "file": "app/Models/TelegramNotificationSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "telegram_token",
+      "telegram_chat_id",
+      "telegram_notifications_deployment_success_thread_id",
+      "telegram_notifications_deployment_failure_thread_id",
+      "telegram_notifications_status_change_thread_id",
+      "telegram_notifications_restart_limit_reached_thread_id",
+      "telegram_notifications_backup_success_thread_id",
+      "telegram_notifications_backup_failure_thread_id",
+      "telegram_notifications_scheduled_task_success_thread_id",
+      "telegram_notifications_scheduled_task_failure_thread_id",
+      "telegram_notifications_docker_cleanup_success_thread_id",
+      "telegram_notifications_docker_cleanup_failure_thread_id",
+      "telegram_notifications_server_disk_usage_thread_id",
+      "telegram_notifications_server_reachable_thread_id",
+      "telegram_notifications_server_unreachable_thread_id",
+      "telegram_notifications_server_patch_thread_id",
+      "telegram_notifications_traefik_outdated_thread_id",
+      "telegram_notifications_image_vulnerabilities_thread_id"
+    ],
+    "hidden": [
+      "telegram_token",
+      "telegram_chat_id",
+      "telegram_notifications_deployment_success_thread_id",
+      "telegram_notifications_deployment_failure_thread_id",
+      "telegram_notifications_status_change_thread_id",
+      "telegram_notifications_restart_limit_reached_thread_id",
+      "telegram_notifications_backup_success_thread_id",
+      "telegram_notifications_backup_failure_thread_id",
+      "telegram_notifications_scheduled_task_success_thread_id",
+      "telegram_notifications_scheduled_task_failure_thread_id",
+      "telegram_notifications_docker_cleanup_success_thread_id",
+      "telegram_notifications_docker_cleanup_failure_thread_id",
+      "telegram_notifications_server_disk_usage_thread_id",
+      "telegram_notifications_server_reachable_thread_id",
+      "telegram_notifications_server_unreachable_thread_id",
+      "telegram_notifications_server_patch_thread_id",
+      "telegram_notifications_traefik_outdated_thread_id",
+      "telegram_notifications_image_vulnerabilities_thread_id"
+    ]
+  },
+  {
+    "class": "User",
+    "file": "app/Models/User.php",
+    "parent": "Authenticatable",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "teams",
+        "type": "belongsToMany"
+      },
+      {
+        "name": "changelogReads",
+        "type": "hasMany"
+      },
+      {
+        "name": "stars",
+        "type": "hasMany"
+      },
+      {
+        "name": "oauthIdentities",
+        "type": "hasMany"
+      }
+    ],
+    "encrypted": [],
+    "hidden": [
+      "password",
+      "remember_token",
+      "two_factor_recovery_codes",
+      "two_factor_secret",
+      "created_before_oauth_identities",
+      "created_by_invitation"
+    ]
+  },
+  {
+    "class": "UserChangelogRead",
+    "file": "app/Models/UserChangelogRead.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "user",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "VolumeBackupS3Replica",
+    "file": "app/Models/VolumeBackupS3Replica.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "execution",
+        "type": "belongsTo"
+      },
+      {
+        "name": "s3",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [],
+    "hidden": []
+  },
+  {
+    "class": "WebhookNotificationSettings",
+    "file": "app/Models/WebhookNotificationSettings.php",
+    "parent": "Model",
+    "table": "UNVERIFIED(default pluralization)",
+    "relations": [
+      {
+        "name": "team",
+        "type": "belongsTo"
+      }
+    ],
+    "encrypted": [
+      "webhook_url"
+    ],
+    "hidden": [
+      "webhook_url"
+    ]
+  }
+]

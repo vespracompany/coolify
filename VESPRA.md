@@ -1,0 +1,50 @@
+# Vespra × Coolify
+
+Coolify is an open-source, self-hostable PaaS (Apache-2.0). Vespra forks it at commit `3d00c4a8e9f1c7c64412f47bf504544a97a142d8` to own features, UI, and later stack splits. This file indexes the map. **Do not edit upstream app code for documentation work** — add under `docs/vespra/`.
+
+## Run it
+
+See [docs/vespra/00-run-it.md](docs/vespra/00-run-it.md).
+
+Short path: copy `.env.development.example` → `.env`, set `APP_KEY` and `APP_URL=http://localhost:8000`, then:
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build
+# if needed: composer install + npm run build on the host; REDIS_HOST=host.docker.internal
+docker exec coolify php artisan migrate:fresh --seed --force
+```
+
+Open `http://localhost:8000` — `test@example.com` / `password`.
+
+## Map index
+
+| Doc | Contents |
+|-----|----------|
+| [docs/vespra/00-run-it.md](docs/vespra/00-run-it.md) | Clean machine runbook, ports, reset, test baseline |
+| [docs/vespra/01-inventory.md](docs/vespra/01-inventory.md) | Stack, compose, routes, schema, models, jobs, API gap |
+| [docs/vespra/schema.sql](docs/vespra/schema.sql) | Postgres schema-only dump |
+| [docs/vespra/02-architecture.md](docs/vespra/02-architecture.md) | Layers, tenancy, auth, config key names |
+| [docs/vespra/flows/](docs/vespra/flows/) | Nine end-to-end flows |
+| [docs/vespra/04-seams.md](docs/vespra/04-seams.md) | UI/API gaps, DB, peel plan, upstream hotspots |
+| [docs/vespra/05-change-guide.md](docs/vespra/05-change-guide.md) | How to change fields, screens, API, templates |
+| [docs/vespra/06-security.md](docs/vespra/06-security.md) | Secrets, isolation, webhook review areas |
+| [docs/vespra/GLOSSARY.md](docs/vespra/GLOSSARY.md) | Terms |
+| [docs/vespra/generated/](docs/vespra/generated/) | Tool dumps (routes, models, Livewire actions) |
+
+## Top 10 files to read first
+
+1. [AGENTS.md](AGENTS.md) — project conventions (override with Vespra rules when they conflict)
+2. [DEVELOPMENT.md](DEVELOPMENT.md) — local Docker
+3. [routes/web.php](routes/web.php) — UI entry
+4. [routes/api.php](routes/api.php) — REST
+5. [app/Jobs/ApplicationDeploymentJob.php](app/Jobs/ApplicationDeploymentJob.php) — deploy
+6. [bootstrap/helpers/docker.php](bootstrap/helpers/docker.php) — proxy labels
+7. [app/Models/Server.php](app/Models/Server.php) — SSH hosts
+8. [app/Models/Application.php](app/Models/Application.php) — apps
+9. [app/Providers/AuthServiceProvider.php](app/Providers/AuthServiceProvider.php) — policies
+10. [SECURITY.md](SECURITY.md) — threat model
+
+## Agents
+
+Cursor: [.cursor/rules/vespra-fork.mdc](.cursor/rules/vespra-fork.mdc)  
+Claude: [CLAUDE.md](CLAUDE.md)

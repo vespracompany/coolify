@@ -1,0 +1,427 @@
+[
+  {
+    "class": "ApiTokenExpirationWarningJob",
+    "file": "app/Jobs/ApiTokenExpirationWarningJob.php",
+    "queue": null
+  },
+  {
+    "class": "ApplicationDeploymentJob",
+    "file": "app/Jobs/ApplicationDeploymentJob.php",
+    "queue": null
+  },
+  {
+    "class": "ApplicationPullRequestUpdateJob",
+    "file": "app/Jobs/ApplicationPullRequestUpdateJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "CancelSupersededDeploymentJob",
+    "file": "app/Jobs/CancelSupersededDeploymentJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckAndStartSentinelJob",
+    "file": "app/Jobs/CheckAndStartSentinelJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckDomainDnsJob",
+    "file": "app/Jobs/CheckDomainDnsJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckForUpdatesJob",
+    "file": "app/Jobs/CheckForUpdatesJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckHelperImageJob",
+    "file": "app/Jobs/CheckHelperImageJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckMissingDatabaseBackupsJob",
+    "file": "app/Jobs/CheckMissingDatabaseBackupsJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckMissingVolumeBackupsJob",
+    "file": "app/Jobs/CheckMissingVolumeBackupsJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckTraefikVersionForServerJob",
+    "file": "app/Jobs/CheckTraefikVersionForServerJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckTraefikVersionJob",
+    "file": "app/Jobs/CheckTraefikVersionJob.php",
+    "queue": null
+  },
+  {
+    "class": "CheckTransferFinishStepsJob",
+    "file": "app/Jobs/CheckTransferFinishStepsJob.php",
+    "queue": null
+  },
+  {
+    "class": "CleanupGithubRunnerJob",
+    "file": "app/Jobs/CleanupGithubRunnerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "CleanupHelperContainersJob",
+    "file": "app/Jobs/CleanupHelperContainersJob.php",
+    "queue": null
+  },
+  {
+    "class": "CleanupInstanceStuffsJob",
+    "file": "app/Jobs/CleanupInstanceStuffsJob.php",
+    "queue": null
+  },
+  {
+    "class": "CleanupLivewireTemporaryUploads",
+    "file": "app/Jobs/CleanupLivewireTemporaryUploads.php",
+    "queue": null
+  },
+  {
+    "class": "CleanupOrphanedPreviewContainersJob",
+    "file": "app/Jobs/CleanupOrphanedPreviewContainersJob.php",
+    "queue": null
+  },
+  {
+    "class": "CleanupStaleMultiplexedConnections",
+    "file": "app/Jobs/CleanupStaleMultiplexedConnections.php",
+    "queue": null
+  },
+  {
+    "class": "CleanupUnusedSshKeys",
+    "file": "app/Jobs/CleanupUnusedSshKeys.php",
+    "queue": null
+  },
+  {
+    "class": "ConfigureDnsRecordJob",
+    "file": "app/Jobs/ConfigureDnsRecordJob.php",
+    "queue": null
+  },
+  {
+    "class": "CoolifyTask",
+    "file": "app/Jobs/CoolifyTask.php",
+    "queue": "high"
+  },
+  {
+    "class": "DatabaseBackupJob",
+    "file": "app/Jobs/DatabaseBackupJob.php",
+    "queue": null
+  },
+  {
+    "class": "DatabaseStartJob",
+    "file": "app/Jobs/DatabaseStartJob.php",
+    "queue": null
+  },
+  {
+    "class": "DeleteFileDownloadJob",
+    "file": "app/Jobs/DeleteFileDownloadJob.php",
+    "queue": null
+  },
+  {
+    "class": "DeleteResourceJob",
+    "file": "app/Jobs/DeleteResourceJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "DeregisterGithubRunnerJob",
+    "file": "app/Jobs/DeregisterGithubRunnerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "DockerCleanupJob",
+    "file": "app/Jobs/DockerCleanupJob.php",
+    "queue": null
+  },
+  {
+    "class": "FinalizeResourceMigrationJob",
+    "file": "app/Jobs/FinalizeResourceMigrationJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "GithubAppPermissionJob",
+    "file": "app/Jobs/GithubAppPermissionJob.php",
+    "queue": null
+  },
+  {
+    "class": "HostPathCloneJob",
+    "file": "app/Jobs/HostPathCloneJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ImageRescanJob",
+    "file": "app/Jobs/ImageRescanJob.php",
+    "queue": null
+  },
+  {
+    "class": "ImageScanAlertCheckJob",
+    "file": "app/Jobs/ImageScanAlertCheckJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ImageScanDigestJob",
+    "file": "app/Jobs/ImageScanDigestJob.php",
+    "queue": null
+  },
+  {
+    "class": "MigrateServerToInstanceJob",
+    "file": "app/Jobs/MigrateServerToInstanceJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "NotifyResourceStoppedJob",
+    "file": "app/Jobs/NotifyResourceStoppedJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "PrepareFileDownloadJob",
+    "file": "app/Jobs/PrepareFileDownloadJob.php",
+    "queue": null
+  },
+  {
+    "class": "PrepareImageScannerJob",
+    "file": "app/Jobs/PrepareImageScannerJob.php",
+    "queue": null
+  },
+  {
+    "class": "ProcessGithubPullRequestWebhook",
+    "file": "app/Jobs/ProcessGithubPullRequestWebhook.php",
+    "queue": null
+  },
+  {
+    "class": "ProvisionGithubRunnerJob",
+    "file": "app/Jobs/ProvisionGithubRunnerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "PullChangelog",
+    "file": "app/Jobs/PullChangelog.php",
+    "queue": "high"
+  },
+  {
+    "class": "PullTemplatesFromCDN",
+    "file": "app/Jobs/PullTemplatesFromCDN.php",
+    "queue": "high"
+  },
+  {
+    "class": "PushServerUpdateJob",
+    "file": "app/Jobs/PushServerUpdateJob.php",
+    "queue": null
+  },
+  {
+    "class": "ReconcileGithubRunnersJob",
+    "file": "app/Jobs/ReconcileGithubRunnersJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "RefreshCandidatesJob",
+    "file": "app/Jobs/RefreshCandidatesJob.php",
+    "queue": null
+  },
+  {
+    "class": "RefreshImageScanSummariesJob",
+    "file": "app/Jobs/RefreshImageScanSummariesJob.php",
+    "queue": null
+  },
+  {
+    "class": "RegenerateSslCertJob",
+    "file": "app/Jobs/RegenerateSslCertJob.php",
+    "queue": null
+  },
+  {
+    "class": "ReleaseManagedDnsRecordsJob",
+    "file": "app/Jobs/ReleaseManagedDnsRecordsJob.php",
+    "queue": null
+  },
+  {
+    "class": "ReleaseRemovedDnsHostnamesJob",
+    "file": "app/Jobs/ReleaseRemovedDnsHostnamesJob.php",
+    "queue": null
+  },
+  {
+    "class": "RemoveContainerJob",
+    "file": "app/Jobs/RemoveContainerJob.php",
+    "queue": null
+  },
+  {
+    "class": "RemoveRotatedAuthorizedKeyJob",
+    "file": "app/Jobs/RemoveRotatedAuthorizedKeyJob.php",
+    "queue": null
+  },
+  {
+    "class": "RestartProxyJob",
+    "file": "app/Jobs/RestartProxyJob.php",
+    "queue": null
+  },
+  {
+    "class": "RevalidateUnusableS3StoragesJob",
+    "file": "app/Jobs/RevalidateUnusableS3StoragesJob.php",
+    "queue": null
+  },
+  {
+    "class": "RotatePrivateKeyJob",
+    "file": "app/Jobs/RotatePrivateKeyJob.php",
+    "queue": null
+  },
+  {
+    "class": "ScanHostPackagesJob",
+    "file": "app/Jobs/ScanHostPackagesJob.php",
+    "queue": null
+  },
+  {
+    "class": "ScanResourceImagesJob",
+    "file": "app/Jobs/ScanResourceImagesJob.php",
+    "queue": null
+  },
+  {
+    "class": "ScheduledJobManager",
+    "file": "app/Jobs/ScheduledJobManager.php",
+    "queue": null
+  },
+  {
+    "class": "ScheduledTaskJob",
+    "file": "app/Jobs/ScheduledTaskJob.php",
+    "queue": null
+  },
+  {
+    "class": "SendMessageToDiscordJob",
+    "file": "app/Jobs/SendMessageToDiscordJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SendMessageToPushoverJob",
+    "file": "app/Jobs/SendMessageToPushoverJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SendMessageToSlackJob",
+    "file": "app/Jobs/SendMessageToSlackJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SendMessageToTelegramJob",
+    "file": "app/Jobs/SendMessageToTelegramJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SendVerificationEmailJob",
+    "file": "app/Jobs/SendVerificationEmailJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SendWebhookJob",
+    "file": "app/Jobs/SendWebhookJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ServerCheckJob",
+    "file": "app/Jobs/ServerCheckJob.php",
+    "queue": null
+  },
+  {
+    "class": "ServerCloudProviderStatusCheckJob",
+    "file": "app/Jobs/ServerCloudProviderStatusCheckJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ServerConnectionCheckJob",
+    "file": "app/Jobs/ServerConnectionCheckJob.php",
+    "queue": null
+  },
+  {
+    "class": "ServerFilesFromServerJob",
+    "file": "app/Jobs/ServerFilesFromServerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ServerLimitCheckJob",
+    "file": "app/Jobs/ServerLimitCheckJob.php",
+    "queue": null
+  },
+  {
+    "class": "ServerManagerJob",
+    "file": "app/Jobs/ServerManagerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ServerPatchCheckJob",
+    "file": "app/Jobs/ServerPatchCheckJob.php",
+    "queue": null
+  },
+  {
+    "class": "ServerStorageCheckJob",
+    "file": "app/Jobs/ServerStorageCheckJob.php",
+    "queue": null
+  },
+  {
+    "class": "ServerStorageSaveJob",
+    "file": "app/Jobs/ServerStorageSaveJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "StripeProcessJob",
+    "file": "app/Jobs/StripeProcessJob.php",
+    "queue": null
+  },
+  {
+    "class": "SubscriptionCheckoutReminderJob",
+    "file": "app/Jobs/SubscriptionCheckoutReminderJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SubscriptionInvoiceFailedJob",
+    "file": "app/Jobs/SubscriptionInvoiceFailedJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "SyncGithubDeploymentJob",
+    "file": "app/Jobs/SyncGithubDeploymentJob.php",
+    "queue": "default"
+  },
+  {
+    "class": "UpdateCoolifyJob",
+    "file": "app/Jobs/UpdateCoolifyJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "UpdateStripeCustomerEmailJob",
+    "file": "app/Jobs/UpdateStripeCustomerEmailJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ValidateAndInstallServerJob",
+    "file": "app/Jobs/ValidateAndInstallServerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "ValidateNewCloudServerJob",
+    "file": "app/Jobs/ValidateNewCloudServerJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "VerifyStripeSubscriptionStatusJob",
+    "file": "app/Jobs/VerifyStripeSubscriptionStatusJob.php",
+    "queue": "high"
+  },
+  {
+    "class": "VolumeBackupJob",
+    "file": "app/Jobs/VolumeBackupJob.php",
+    "queue": null
+  },
+  {
+    "class": "VolumeBackupRecoveryJob",
+    "file": "app/Jobs/VolumeBackupRecoveryJob.php",
+    "queue": null
+  },
+  {
+    "class": "VolumeCloneJob",
+    "file": "app/Jobs/VolumeCloneJob.php",
+    "queue": "high"
+  }
+]

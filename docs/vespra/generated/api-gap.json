@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "openapi": 234,
+    "routes": 238,
+    "both": 233,
+    "only_openapi": 1,
+    "only_routes": 5
+  },
+  "only_in_openapi": [
+    "/api/v1/applications/{}/secret-manager"
+  ],
+  "only_in_routes": [
+    "/api/feedback",
+    "/api/health",
+    "/api/v1/sentinel/push",
+    "/api/v1/teams/current",
+    "/api/{}"
+  ]
+}
