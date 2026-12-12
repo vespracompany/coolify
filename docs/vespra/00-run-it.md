@@ -85,7 +85,8 @@ Commands attempted at pin `3d00c4a8`:
 |-------|--------|
 | `tests/Feature/AuthorizationMatrixTest.php` | **581 passed** (~34 s) |
 | `AuthorizationMatrixTest` + `tests/Feature/Api` | **1649 passed** (4311 assertions, ~85 s) |
-| Full `php artisan test` / Shard1–3 as one run | **Blocked** — Alpine PHP in `coolify:dev` has **no `GLOB_BRACE`**, so [ComposeContentVolumeSourceValidationTest.php:94-108](../../tests/Unit/ComposeContentVolumeSourceValidationTest.php) throws Pest `DatasetMissing` while loading Unit/Shard suites that include that file. Also default CLI memory often **256M** unless `PHP_MEMORY_LIMIT` / conf.d override. |
+| `--testsuite=Shard2` with `memory_limit=2048M` | **5295 passed**, **56 failed**, **4 skipped** (~356 s). Failures include e.g. `ProxyRestartImagePullTest` (assert successful restart script). Treat as environment baseline, not a product regression analysis. |
+| Full `php artisan test` / Shard1 (includes Unit) | **Blocked at load** — Alpine PHP in `coolify:dev` has **no `GLOB_BRACE`**, so [ComposeContentVolumeSourceValidationTest.php:94-108](../../tests/Unit/ComposeContentVolumeSourceValidationTest.php) throws Pest `DatasetMissing`. Default CLI memory often **256M** unless `PHP_MEMORY_LIMIT` / conf.d override. |
 | `phpunit.pgsql.xml` full suite | **UNVERIFIED** (not completed in this map run) |
 
 Known ratchet helper: [scripts/test-ratchet](../../scripts/test-ratchet) (CI Feature+Unit+Golden vs `tests/known-failures.txt`).
