@@ -1,0 +1,3207 @@
+[
+  {
+    "class": "App\\Livewire\\ActivityMonitor",
+    "file": "app/Livewire/ActivityMonitor.php",
+    "view": null,
+    "actions": [
+      "newMonitorActivity",
+      "clearActivity",
+      "hydrateActivity",
+      "polling"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Admin\\Index",
+    "file": "app/Livewire/Admin/Index.php",
+    "view": "livewire.admin.index",
+    "actions": [
+      "back",
+      "submitSearch",
+      "getSubscribers",
+      "switchUser"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Analytics",
+    "file": "app/Livewire/Analytics.php",
+    "view": "livewire.analytics",
+    "actions": [
+      "setRange",
+      "updatedLive",
+      "refreshTrafficAnalyticsState",
+      "updatedServerUuid",
+      "updatedAppUuid",
+      "loadData",
+      "errorRate",
+      "bandwidthBytes"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Boarding\\Index",
+    "file": "app/Livewire/Boarding/Index.php",
+    "view": "livewire.boarding.index",
+    "actions": [
+      "explanation",
+      "restartBoarding",
+      "skipBoarding",
+      "setServerType",
+      "getProxyType",
+      "selectExistingPrivateKey",
+      "createNewServer",
+      "setPrivateKey",
+      "savePrivateKey",
+      "saveServer",
+      "installServer",
+      "validateServer",
+      "handlePrerequisitesInstalled",
+      "selectProxy",
+      "getProjects",
+      "selectExistingProject",
+      "createNewProject",
+      "showNewResource",
+      "saveAndValidateServer"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Dashboard\\ActiveDeployments",
+    "file": "app/Livewire/Dashboard/ActiveDeployments.php",
+    "view": "livewire.dashboard.active-deployments",
+    "actions": [
+      "refreshDeployments",
+      "activeDeployments",
+      "recentDeployments"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Dashboard\\Canvas",
+    "file": "app/Livewire/Dashboard/Canvas.php",
+    "view": "livewire.dashboard.canvas",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Dashboard\\ServerMetricsChart",
+    "file": "app/Livewire/Dashboard/ServerMetricsChart.php",
+    "view": "livewire.dashboard.server-metrics-chart",
+    "actions": [
+      "loadData"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Dashboard\\TrafficAnalytics",
+    "file": "app/Livewire/Dashboard/TrafficAnalytics.php",
+    "view": "livewire.dashboard.traffic-analytics-placeholder",
+    "actions": [
+      "setRange",
+      "loadData",
+      "errorRate",
+      "bandwidthBytes"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Dashboard",
+    "file": "app/Livewire/Dashboard.php",
+    "view": null,
+    "actions": [
+      "setProjectSort",
+      "setServerSort",
+      "unstar",
+      "reorderStars"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\DeployCanvas",
+    "file": "app/Livewire/DeployCanvas.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\DeploymentsIndicator",
+    "file": "app/Livewire/DeploymentsIndicator.php",
+    "view": "livewire.deployments-indicator",
+    "actions": [
+      "deployments",
+      "deploymentCount",
+      "isOnlyCurrentApplicationDeploying"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Destination\\Index",
+    "file": "app/Livewire/Destination/Index.php",
+    "view": "livewire.destination.index",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Destination\\New\\Docker",
+    "file": "app/Livewire/Destination/New/Docker.php",
+    "view": null,
+    "actions": [
+      "updatedServerId",
+      "generateName",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Destination\\Resources",
+    "file": "app/Livewire/Destination/Resources.php",
+    "view": "livewire.destination.resources",
+    "actions": [
+      "loadResources"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Destination\\Show",
+    "file": "app/Livewire/Destination/Show.php",
+    "view": "livewire.destination.show",
+    "actions": [
+      "submit",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Dev\\LivewireRequestFailurePreview",
+    "file": "app/Livewire/Dev/LivewireRequestFailurePreview.php",
+    "view": "livewire.dev.livewire-request-failure-preview",
+    "actions": [
+      "fail"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Fleet\\Metrics",
+    "file": "app/Livewire/Fleet/Metrics.php",
+    "view": "livewire.fleet.metrics-placeholder",
+    "actions": [
+      "enableMetrics",
+      "updatedServerUuid",
+      "updatedContainerMetric",
+      "setRange",
+      "updatedLive",
+      "pollData",
+      "pollSeconds",
+      "loadData",
+      "containerMeta"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\ForcePasswordReset",
+    "file": "app/Livewire/ForcePasswordReset.php",
+    "view": "livewire.force-password-reset",
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Forms\\ApiTokenForm",
+    "file": "app/Livewire/Forms/ApiTokenForm.php",
+    "view": null,
+    "actions": [
+      "updatedPermissions"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\GlobalSearch",
+    "file": "app/Livewire/GlobalSearch.php",
+    "view": "livewire.global-search",
+    "actions": [
+      "openSearchModal",
+      "closeSearchModal",
+      "updatedSearchQuery",
+      "navigateToResource",
+      "loadServers",
+      "selectServer",
+      "loadDestinations",
+      "selectDestination",
+      "loadProjects",
+      "selectProject",
+      "loadEnvironments",
+      "selectEnvironment",
+      "cancelResourceSelection",
+      "goBack",
+      "getFilteredCreatableItemsProperty",
+      "getSelectedResourceNameProperty",
+      "getServicesProperty"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Help",
+    "file": "app/Livewire/Help.php",
+    "view": "livewire.help",
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\FleetVulnerabilities",
+    "file": "app/Livewire/ImageScan/FleetVulnerabilities.php",
+    "view": null,
+    "actions": [
+      "scanUpdated",
+      "reloadPendingResults",
+      "toggleNotChecked",
+      "toggleServer",
+      "toggleProject",
+      "toggleStatus",
+      "resetFilters",
+      "copyList",
+      "downloadList"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\InstanceImageScanning",
+    "file": "app/Livewire/ImageScan/InstanceImageScanning.php",
+    "view": "livewire.image-scan.instance-image-scanning",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\Packages",
+    "file": "app/Livewire/ImageScan/Packages.php",
+    "view": null,
+    "actions": [
+      "scanUpdated",
+      "toggleType",
+      "toggleImage",
+      "showImage",
+      "resetFilters"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\ScanSettings",
+    "file": "app/Livewire/ImageScan/ScanSettings.php",
+    "view": null,
+    "actions": [
+      "updatedGateMode",
+      "updatedOnScanError",
+      "updatedCountMedium",
+      "updatedAppScanEnabled",
+      "updatedBuildsByTeam",
+      "updatedScanNewServers",
+      "removeIgnore"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\ServerImageScanning",
+    "file": "app/Livewire/ImageScan/ServerImageScanning.php",
+    "view": null,
+    "actions": [
+      "updatedScannerMemoryMb",
+      "updatedScannerSyftTimeout",
+      "updatedScannerGrypeTimeout",
+      "updatedScannerCpus",
+      "scanUpdated",
+      "enable",
+      "prepareScanner",
+      "disable",
+      "deleteScannerData"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\TeamImageScanning",
+    "file": "app/Livewire/ImageScan/TeamImageScanning.php",
+    "view": "livewire.image-scan.team-image-scanning",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\ImageScan\\Vulnerabilities",
+    "file": "app/Livewire/ImageScan/Vulnerabilities.php",
+    "view": null,
+    "actions": [
+      "scanUpdated",
+      "setFixState",
+      "toggleSeverity",
+      "toggleImage",
+      "resetFilters",
+      "selectImage",
+      "showImageFindings",
+      "scanNow",
+      "removeImageOverride",
+      "updateImage",
+      "updateImages",
+      "rebuild",
+      "ignore",
+      "copyList",
+      "downloadList"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\LayoutPopups",
+    "file": "app/Livewire/LayoutPopups.php",
+    "view": "livewire.layout-popups",
+    "actions": [
+      "testEvent"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\MonacoEditor",
+    "file": "app/Livewire/MonacoEditor.php",
+    "view": "components.forms.monaco-editor",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\NavbarDeleteTeam",
+    "file": "app/Livewire/NavbarDeleteTeam.php",
+    "view": "livewire.navbar-delete-team",
+    "actions": [
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Notifications\\Discord",
+    "file": "app/Livewire/Notifications/Discord.php",
+    "view": "livewire.notifications.discord",
+    "actions": [
+      "instantSaveDiscordPingEnabled",
+      "instantSaveDiscordEnabled",
+      "toggleDiscordEnabled",
+      "instantSave",
+      "submit",
+      "saveModel",
+      "sendTestNotification"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Notifications\\Email",
+    "file": "app/Livewire/Notifications/Email.php",
+    "view": "livewire.notifications.email",
+    "actions": [
+      "submit",
+      "selectEmailProvider",
+      "activeEmailProvider",
+      "saveModel",
+      "instantSaveDeploymentCommitDetails",
+      "instantSave",
+      "toggleSmtp",
+      "toggleResend",
+      "submitSmtp",
+      "submitResend",
+      "sendTestEmail"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Notifications\\Pushover",
+    "file": "app/Livewire/Notifications/Pushover.php",
+    "view": "livewire.notifications.pushover",
+    "actions": [
+      "instantSavePushoverEnabled",
+      "togglePushoverEnabled",
+      "instantSave",
+      "submit",
+      "saveModel",
+      "sendTestNotification"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Notifications\\Slack",
+    "file": "app/Livewire/Notifications/Slack.php",
+    "view": "livewire.notifications.slack",
+    "actions": [
+      "instantSaveSlackEnabled",
+      "toggleSlackEnabled",
+      "instantSave",
+      "submit",
+      "saveModel",
+      "sendTestNotification"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Notifications\\Telegram",
+    "file": "app/Livewire/Notifications/Telegram.php",
+    "view": "livewire.notifications.telegram",
+    "actions": [
+      "instantSave",
+      "submit",
+      "instantSaveTelegramEnabled",
+      "toggleTelegramEnabled",
+      "saveModel",
+      "sendTestNotification"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Notifications\\Webhook",
+    "file": "app/Livewire/Notifications/Webhook.php",
+    "view": "livewire.notifications.webhook",
+    "actions": [
+      "instantSaveWebhookEnabled",
+      "toggleWebhookEnabled",
+      "instantSave",
+      "submit",
+      "saveModel",
+      "sendTestNotification"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Profile\\Appearance",
+    "file": "app/Livewire/Profile/Appearance.php",
+    "view": "livewire.profile.appearance",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Profile\\Index",
+    "file": "app/Livewire/Profile/Index.php",
+    "view": null,
+    "actions": [
+      "uploadAvatar",
+      "removeAvatar",
+      "submit",
+      "requestEmailChange",
+      "verifyEmailChange",
+      "resendVerificationCode",
+      "cancelEmailChange",
+      "showEmailChangeForm",
+      "resetPassword",
+      "deleteAccount",
+      "enableTwoFactor",
+      "disableTwoFactor",
+      "regenerateRecoveryCodes"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Profile\\Passkeys",
+    "file": "app/Livewire/Profile/Passkeys.php",
+    "view": null,
+    "actions": [
+      "registered",
+      "rename",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\AddEmpty",
+    "file": "app/Livewire/Project/AddEmpty.php",
+    "view": null,
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Advanced",
+    "file": "app/Livewire/Project/Application/Advanced.php",
+    "view": null,
+    "actions": [
+      "instantSave",
+      "submit",
+      "saveCustomName",
+      "saveCustomNamePrefix",
+      "saveCertificateResolverMode",
+      "saveCertificateResolver",
+      "saveStopGracePeriod",
+      "saveRollingUpdateDrainSeconds",
+      "saveMaxRestartCount",
+      "refreshGpus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Analytics",
+    "file": "app/Livewire/Project/Application/Analytics.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Backup\\Create",
+    "file": "app/Livewire/Project/Application/Backup/Create.php",
+    "view": "livewire.project.application.backup.create",
+    "actions": [
+      "updatedTargetKey",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Backup\\Index",
+    "file": "app/Livewire/Project/Application/Backup/Index.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Backup\\Show",
+    "file": "app/Livewire/Project/Application/Backup/Show.php",
+    "view": "livewire.project.application.backup.show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Configuration",
+    "file": "app/Livewire/Project/Application/Configuration.php",
+    "view": "livewire.project.application.configuration",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Deployment\\Index",
+    "file": "app/Livewire/Project/Application/Deployment/Index.php",
+    "view": null,
+    "actions": [
+      "updatedDefaultTake",
+      "setSelectedDeployment",
+      "reloadDeployments",
+      "previousPage",
+      "nextPage",
+      "goToPage",
+      "updatedSearch",
+      "toggleDeploymentFilter",
+      "setPullRequestFilter",
+      "setDeploymentSort",
+      "updatedPullRequestId",
+      "clearFilter"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Deployment\\Show",
+    "file": "app/Livewire/Project/Application/Deployment/Show.php",
+    "view": "livewire.project.application.deployment.show",
+    "actions": [
+      "selectDeployment",
+      "toggleDebug",
+      "deployAnyway",
+      "getImageScanGateProperty",
+      "refreshQueue",
+      "polling",
+      "getHostKeyChangedSourceUrlProperty",
+      "getLogLinesProperty",
+      "exportLogs",
+      "downloadAllLogs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\DeploymentNavbar",
+    "file": "app/Livewire/Project/Application/DeploymentNavbar.php",
+    "view": null,
+    "actions": [
+      "deploymentFinished",
+      "show_debug",
+      "force_start",
+      "cancel"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Domains",
+    "file": "app/Livewire/Project/Application/Domains.php",
+    "view": "livewire.project.application.domains",
+    "actions": [
+      "refreshDomains",
+      "pollDnsChecks",
+      "toggleNoindexDomain",
+      "updateRedirect",
+      "updateForceHttps",
+      "updatePermanentRedirect",
+      "loadDomainState",
+      "serviceRedirectWireKey",
+      "checkAllDns",
+      "checkDomainDns",
+      "dnsTargetLabel",
+      "updatedNewDomainParts",
+      "resetAddDomainForm",
+      "confirmDomainUsage",
+      "confirmUseUnknownPort",
+      "cancelUseUnknownPort",
+      "updatedShowDomainConflictModal",
+      "addDomain",
+      "updatedEditingDomainParts",
+      "startEdit",
+      "addSuggestedDomain",
+      "cancelEdit",
+      "regenerateEditingDomain",
+      "updateDomain",
+      "removeDomain",
+      "removeDomainByKey",
+      "generateDomain",
+      "setRedirect",
+      "updateServiceRedirect",
+      "setServiceRedirect"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\General",
+    "file": "app/Livewire/Project/Application/General.php",
+    "view": null,
+    "actions": [
+      "setSiteType",
+      "instantSave",
+      "loadComposeFile",
+      "syncLoadedComposeFile",
+      "generateDomain",
+      "updatedIsStatic",
+      "updatedBuildPack",
+      "getWildcardDomain",
+      "generateNginxConfiguration",
+      "confirmManagedLabels",
+      "cancelManagedLabels",
+      "resetDefaultLabels",
+      "checkFqdns",
+      "confirmDomainUsage",
+      "setRedirect",
+      "submit",
+      "getDetectedPortInfoProperty",
+      "getDockerComposeBuildCommandPreviewProperty",
+      "getDockerComposeStartCommandPreviewProperty"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Heading",
+    "file": "app/Livewire/Project/Application/Heading.php",
+    "view": null,
+    "actions": [
+      "needsComposeFile",
+      "loadComposeFile",
+      "checkStatus",
+      "stopFailed",
+      "manualCheckStatus",
+      "getRunningDeploymentUrlProperty",
+      "loadRestartPlan",
+      "imageScanGate",
+      "force_deploy_without_cache",
+      "deploy",
+      "stop",
+      "restart"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\InternalAccess",
+    "file": "app/Livewire/Project/Application/InternalAccess.php",
+    "view": "livewire.project.application.internal-access",
+    "actions": [
+      "refreshApplicationNetworking",
+      "loadCurrentInternalHostname"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Preview\\Form",
+    "file": "app/Livewire/Project/Application/Preview/Form.php",
+    "view": null,
+    "actions": [
+      "submit",
+      "resetToDefault",
+      "generateRealUrl"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\PreviewDomains",
+    "file": "app/Livewire/Project/Application/PreviewDomains.php",
+    "view": null,
+    "actions": [
+      "addDomain",
+      "generateDomain",
+      "startEdit",
+      "updateDomain",
+      "regenerateEditingDomain",
+      "cancelEdit",
+      "confirmUseUnknownPort",
+      "cancelUseUnknownPort",
+      "removeDomain",
+      "removeDomainByKey",
+      "checkAllDns",
+      "checkDomainDns",
+      "pollDnsChecks"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Previews",
+    "file": "app/Livewire/Project/Application/Previews.php",
+    "view": null,
+    "actions": [
+      "savePreviewSettings",
+      "togglePreviewDeployments",
+      "refreshPreviewDomains",
+      "load_prs",
+      "save_preview",
+      "add",
+      "force_deploy_without_cache",
+      "add_and_deploy",
+      "deploy",
+      "addDockerImagePreview",
+      "stop",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Rollback",
+    "file": "app/Livewire/Project/Application/Rollback.php",
+    "view": null,
+    "actions": [
+      "saveSettings",
+      "rollbackImage",
+      "loadImages"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\ServerStatusBadge",
+    "file": "app/Livewire/Project/Application/ServerStatusBadge.php",
+    "view": "livewire.project.application.server-status-badge",
+    "actions": [
+      "refreshStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Source",
+    "file": "app/Livewire/Project/Application/Source.php",
+    "view": null,
+    "actions": [
+      "updatedGitRepository",
+      "updatedGitBranch",
+      "updatedGitCommitSha",
+      "knownHostFingerprints",
+      "publishedHostKeyFingerprints",
+      "removeHostKey",
+      "fetchedHostKeyFingerprints",
+      "fetchHostKeys",
+      "acceptFetchedHostKeys",
+      "declineFetchedHostKeys",
+      "setPrivateKey",
+      "submit",
+      "removeGitHttpsCredential",
+      "changeSource"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Status",
+    "file": "app/Livewire/Project/Application/Status.php",
+    "view": null,
+    "actions": [
+      "refreshStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Application\\Swarm",
+    "file": "app/Livewire/Project/Application/Swarm.php",
+    "view": "livewire.project.application.swarm",
+    "actions": [
+      "instantSave",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\CloneMe",
+    "file": "app/Livewire/Project/CloneMe.php",
+    "view": "livewire.project.clone-me",
+    "actions": [
+      "toggleVolumeCloning",
+      "selectServer",
+      "clone"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Backup\\ExecutionHistory",
+    "file": "app/Livewire/Project/Database/Backup/ExecutionHistory.php",
+    "view": null,
+    "actions": [
+      "updatedPerPage",
+      "sortExecutions",
+      "openExecution",
+      "downloadExecution",
+      "deleteExecution",
+      "cleanupFailed",
+      "cleanupDeleted",
+      "closeExecutionModal"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Backup\\Index",
+    "file": "app/Livewire/Project/Database/Backup/Index.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\BackupEdit",
+    "file": "app/Livewire/Project/Database/BackupEdit.php",
+    "view": null,
+    "actions": [
+      "delete",
+      "instantSave",
+      "toggleEnabled",
+      "updatedS3StorageIds",
+      "toggleS3",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\BackupExecutions",
+    "file": "app/Livewire/Project/Database/BackupExecutions.php",
+    "view": null,
+    "actions": [
+      "cleanupFailed",
+      "cleanupDeleted",
+      "deleteBackup",
+      "download_file",
+      "refreshBackupExecutions",
+      "reloadExecutions",
+      "previousPage",
+      "nextPage",
+      "executionMessage",
+      "server"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\BackupNowButton",
+    "file": "app/Livewire/Project/Database/BackupNowButton.php",
+    "view": "livewire.project.database.backup-now-button",
+    "actions": [
+      "refreshStatus",
+      "backupNow"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Clickhouse\\General",
+    "file": "app/Livewire/Project/Database/Clickhouse/General.php",
+    "view": null,
+    "actions": [
+      "instantSaveAdvanced",
+      "instantSave",
+      "keepCurrentDataVolume",
+      "databaseProxyStopped",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Clickhouse\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Clickhouse/StatusInfo.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Configuration",
+    "file": "app/Livewire/Project/Database/Configuration.php",
+    "view": "livewire.project.database.configuration",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\CreateScheduledBackup",
+    "file": "app/Livewire/Project/Database/CreateScheduledBackup.php",
+    "view": null,
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Dragonfly\\General",
+    "file": "app/Livewire/Project/Database/Dragonfly/General.php",
+    "view": null,
+    "actions": [
+      "instantSaveAdvanced",
+      "instantSave",
+      "databaseProxyStopped",
+      "submit",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Dragonfly\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Dragonfly/StatusInfo.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Heading",
+    "file": "app/Livewire/Project/Database/Heading.php",
+    "view": null,
+    "actions": [
+      "activityFinished",
+      "checkStatus",
+      "checkDeployments",
+      "reopenDeployment",
+      "manualCheckStatus",
+      "stop",
+      "restart",
+      "start"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Health",
+    "file": "app/Livewire/Project/Database/Health.php",
+    "view": "livewire.project.database.health",
+    "actions": [
+      "instantSave",
+      "submit",
+      "toggleHealthcheck"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Import",
+    "file": "app/Livewire/Project/Database/Import.php",
+    "view": null,
+    "actions": [
+      "refreshStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\ImportForm",
+    "file": "app/Livewire/Project/Database/ImportForm.php",
+    "view": null,
+    "actions": [
+      "resource",
+      "sqliteDatabaseFiles",
+      "server",
+      "resetActivityId",
+      "updatedDumpAll",
+      "updatedReplaceExisting",
+      "updatedKeepOwners",
+      "updatedRestoreMysqlUsers",
+      "updatedSqliteDatabase",
+      "selectSqliteDatabaseFor",
+      "checkFile",
+      "updatedCustomLocation",
+      "selectUploadedFile",
+      "runImport",
+      "loadAvailableS3Storages",
+      "updatedS3Path",
+      "updatedS3StorageId",
+      "checkS3File",
+      "restoreFromS3",
+      "buildRestoreCommand"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\InitScript",
+    "file": "app/Livewire/Project/Database/InitScript.php",
+    "view": null,
+    "actions": [
+      "submit",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Keydb\\General",
+    "file": "app/Livewire/Project/Database/Keydb/General.php",
+    "view": null,
+    "actions": [
+      "instantSaveAdvanced",
+      "instantSave",
+      "databaseProxyStopped",
+      "submit",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Keydb\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Keydb/StatusInfo.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Mariadb\\General",
+    "file": "app/Livewire/Project/Database/Mariadb/General.php",
+    "view": "livewire.project.database.mariadb.general",
+    "actions": [
+      "instantSaveAdvanced",
+      "submit",
+      "instantSave",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Mariadb\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Mariadb/StatusInfo.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Mongodb\\General",
+    "file": "app/Livewire/Project/Database/Mongodb/General.php",
+    "view": "livewire.project.database.mongodb.general",
+    "actions": [
+      "instantSaveAdvanced",
+      "submit",
+      "instantSave",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Mongodb\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Mongodb/StatusInfo.php",
+    "view": null,
+    "actions": [
+      "updatedSslMode"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Mysql\\General",
+    "file": "app/Livewire/Project/Database/Mysql/General.php",
+    "view": "livewire.project.database.mysql.general",
+    "actions": [
+      "instantSaveAdvanced",
+      "submit",
+      "instantSave",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Mysql\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Mysql/StatusInfo.php",
+    "view": null,
+    "actions": [
+      "updatedSslMode"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Postgresql\\General",
+    "file": "app/Livewire/Project/Database/Postgresql/General.php",
+    "view": null,
+    "actions": [
+      "instantSaveAdvanced",
+      "instantSave",
+      "save_init_script",
+      "delete_init_script",
+      "save_new_init_script",
+      "submit",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Postgresql\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Postgresql/StatusInfo.php",
+    "view": null,
+    "actions": [
+      "updatedSslMode"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Redis\\General",
+    "file": "app/Livewire/Project/Database/Redis/General.php",
+    "view": "livewire.project.database.redis.general",
+    "actions": [
+      "instantSaveAdvanced",
+      "submit",
+      "instantSave",
+      "refresh",
+      "isSharedVariable"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Redis\\StatusInfo",
+    "file": "app/Livewire/Project/Database/Redis/StatusInfo.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\ScheduledBackups",
+    "file": "app/Livewire/Project/Database/ScheduledBackups.php",
+    "view": "livewire.project.database.scheduled-backups",
+    "actions": [
+      "openSchedule",
+      "closeScheduleModal",
+      "backupNow",
+      "setCustomType",
+      "delete",
+      "refreshScheduledBackups"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Sqlite\\ConnectApplication",
+    "file": "app/Livewire/Project/Database/Sqlite/ConnectApplication.php",
+    "view": "livewire.project.database.sqlite.connect-application",
+    "actions": [
+      "connect",
+      "getConnectionsProperty",
+      "composeConnections",
+      "unlink"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Sqlite\\General",
+    "file": "app/Livewire/Project/Database/Sqlite/General.php",
+    "view": null,
+    "actions": [
+      "instantSaveAdvanced",
+      "submit",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Database\\Status",
+    "file": "app/Livewire/Project/Database/Status.php",
+    "view": null,
+    "actions": [
+      "refreshStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\DeleteEnvironment",
+    "file": "app/Livewire/Project/DeleteEnvironment.php",
+    "view": null,
+    "actions": [
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\DeleteProject",
+    "file": "app/Livewire/Project/DeleteProject.php",
+    "view": null,
+    "actions": [
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Edit",
+    "file": "app/Livewire/Project/Edit.php",
+    "view": null,
+    "actions": [
+      "uploadIcon",
+      "removeIcon",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\EnvironmentCanvas",
+    "file": "app/Livewire/Project/EnvironmentCanvas.php",
+    "view": "livewire.project.environment-canvas",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\EnvironmentEdit",
+    "file": "app/Livewire/Project/EnvironmentEdit.php",
+    "view": "livewire.project.environment-edit",
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Index",
+    "file": "app/Livewire/Project/Index.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\DockerCompose",
+    "file": "app/Livewire/Project/New/DockerCompose.php",
+    "view": null,
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\DockerImage",
+    "file": "app/Livewire/Project/New/DockerImage.php",
+    "view": "livewire.project.new.docker-image",
+    "actions": [
+      "updatedImageName",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\GiteaPrivateRepository",
+    "file": "app/Livewire/Project/New/GiteaPrivateRepository.php",
+    "view": null,
+    "actions": [
+      "updatedSelectedProjectId",
+      "updatedBuildPack",
+      "loadRepositories",
+      "loadBranches",
+      "submit",
+      "instantSave"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\GithubPrivateRepository",
+    "file": "app/Livewire/Project/New/GithubPrivateRepository.php",
+    "view": null,
+    "actions": [
+      "updatedSelectedRepositoryId",
+      "updatedBuildPack",
+      "loadRepositories",
+      "loadBranches",
+      "submit",
+      "instantSave"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\GithubPrivateRepositoryDeployKey",
+    "file": "app/Livewire/Project/New/GithubPrivateRepositoryDeployKey.php",
+    "view": null,
+    "actions": [
+      "updatedBuildPack",
+      "instantSave",
+      "setPrivateKey",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\GitlabPrivateRepository",
+    "file": "app/Livewire/Project/New/GitlabPrivateRepository.php",
+    "view": null,
+    "actions": [
+      "updatedSelectedProjectId",
+      "updatedBuildPack",
+      "loadRepositories",
+      "loadBranches",
+      "submit",
+      "instantSave"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\PublicGitRepository",
+    "file": "app/Livewire/Project/New/PublicGitRepository.php",
+    "view": null,
+    "actions": [
+      "updatedBuildPack",
+      "instantSave",
+      "loadBranch",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\Select",
+    "file": "app/Livewire/Project/New/Select.php",
+    "view": "livewire.project.new.select",
+    "actions": [
+      "updatedSelectedEnvironment",
+      "loadServices",
+      "instantSave",
+      "setType",
+      "setServer",
+      "setDestination",
+      "setDatabaseImage",
+      "whatToDoNext",
+      "loadServers"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\New\\SimpleDockerfile",
+    "file": "app/Livewire/Project/New/SimpleDockerfile.php",
+    "view": null,
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\ProjectCanvas",
+    "file": "app/Livewire/Project/ProjectCanvas.php",
+    "view": "livewire.project.project-canvas",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\ProjectsCanvas",
+    "file": "app/Livewire/Project/ProjectsCanvas.php",
+    "view": "livewire.project.projects-canvas",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Resource\\Create",
+    "file": "app/Livewire/Project/Resource/Create.php",
+    "view": null,
+    "actions": [
+      "createResource"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Resource\\Index",
+    "file": "app/Livewire/Project/Resource/Index.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Analytics",
+    "file": "app/Livewire/Project/Service/Analytics.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\BackupExecutions",
+    "file": "app/Livewire/Project/Service/BackupExecutions.php",
+    "view": null,
+    "actions": [
+      "updatedPerPage",
+      "sortExecutions",
+      "openExecution",
+      "downloadExecution",
+      "closeExecutionModal"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Configuration",
+    "file": "app/Livewire/Project/Service/Configuration.php",
+    "view": "livewire.project.service.configuration",
+    "actions": [
+      "refreshServices",
+      "restartApplication",
+      "restartDatabase"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\DatabaseBackups",
+    "file": "app/Livewire/Project/Service/DatabaseBackups.php",
+    "view": "livewire.project.service.database-backups",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Domains",
+    "file": "app/Livewire/Project/Service/Domains.php",
+    "view": "livewire.project.service.domains",
+    "actions": [
+      "refreshDomains",
+      "pollDnsChecks",
+      "toggleNoindexDomain",
+      "updateForceHttps",
+      "updatePermanentRedirect",
+      "loadDomainState",
+      "updatedServiceRedirects",
+      "dnsTargetLabel",
+      "checkAllDns",
+      "checkDomainDns",
+      "updatedNewDomainParts",
+      "updatedEditingDomainParts",
+      "confirmDomainUsage",
+      "updateServiceRedirect",
+      "setServiceRedirect",
+      "confirmRemovePort",
+      "cancelRemovePort",
+      "addDomain",
+      "startEdit",
+      "cancelEdit",
+      "updateDomain",
+      "removeDomain",
+      "removeDomainByKey",
+      "addSuggestedDomain",
+      "generateDomain",
+      "regenerateEditingDomain"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\EditCompose",
+    "file": "app/Livewire/Project/Service/EditCompose.php",
+    "view": "livewire.project.service.edit-compose",
+    "actions": [
+      "envsUpdated",
+      "refreshEnvs",
+      "validateCompose",
+      "saveEditedCompose",
+      "instantSave"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\FileStorage",
+    "file": "app/Livewire/Project/Service/FileStorage.php",
+    "view": null,
+    "actions": [
+      "refreshBackupStatus",
+      "useVariablePath",
+      "convertToDirectory",
+      "loadStorageOnServer",
+      "convertToFile",
+      "delete",
+      "submit",
+      "instantSave"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Heading",
+    "file": "app/Livewire/Project/Service/Heading.php",
+    "view": null,
+    "actions": [
+      "checkStatus",
+      "manualCheckStatus",
+      "serviceChecked",
+      "checkDeployments",
+      "reopenDeployment",
+      "start",
+      "forceDeploy",
+      "stop",
+      "restart",
+      "removeSelectedResourceContainer",
+      "pullAndRestartEvent"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\ImportBackup",
+    "file": "app/Livewire/Project/Service/ImportBackup.php",
+    "view": "livewire.project.service.import-backup",
+    "actions": [
+      "databases",
+      "selectedDatabase"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Index",
+    "file": "app/Livewire/Project/Service/Index.php",
+    "view": null,
+    "actions": [
+      "generateDockerCompose",
+      "refreshFileStorages",
+      "deleteDatabase",
+      "instantSaveExclude",
+      "instantSaveLogDrain",
+      "convertToApplication",
+      "enablePublicAccess",
+      "disablePublicAccess",
+      "instantSave",
+      "submitDatabase",
+      "saveMaxRestartCount",
+      "instantSaveApplication",
+      "instantSaveApplicationSettings",
+      "instantSaveApplicationAdvanced",
+      "deleteApplication",
+      "convertToDatabase",
+      "confirmDomainUsage",
+      "confirmRemovePort",
+      "cancelRemovePort",
+      "submitApplication"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\ResourceCard",
+    "file": "app/Livewire/Project/Service/ResourceCard.php",
+    "view": null,
+    "actions": [
+      "refreshResource",
+      "restart"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\StackForm",
+    "file": "app/Livewire/Project/Service/StackForm.php",
+    "view": "livewire.project.service.stack-form",
+    "actions": [
+      "saveCompose",
+      "instantSave",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Status",
+    "file": "app/Livewire/Project/Service/Status.php",
+    "view": null,
+    "actions": [
+      "refreshStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\Storage",
+    "file": "app/Livewire/Project/Service/Storage.php",
+    "view": "livewire.project.service.storage",
+    "actions": [
+      "refreshStoragesFromEvent",
+      "refreshStorages",
+      "setActiveTab",
+      "getFilesProperty",
+      "getDirectoriesProperty",
+      "getVolumeUnavailableReasonProperty",
+      "getVolumeCountProperty",
+      "getFileCountProperty",
+      "getDirectoryCountProperty",
+      "submitPersistentVolume",
+      "submitFileStorage",
+      "submitHostFileStorage",
+      "submitFileStorageDirectory",
+      "clearForm",
+      "fileStorageHostPath",
+      "fileStoragePreviewPath"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\VolumeBackup\\Create",
+    "file": "app/Livewire/Project/Service/VolumeBackup/Create.php",
+    "view": "livewire.project.application.backup.create",
+    "actions": [
+      "updatedTargetKey",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\VolumeBackup\\Index",
+    "file": "app/Livewire/Project/Service/VolumeBackup/Index.php",
+    "view": null,
+    "actions": [
+      "openSchedule",
+      "closeScheduleModal",
+      "backupNow"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Service\\VolumeBackup\\Show",
+    "file": "app/Livewire/Project/Service/VolumeBackup/Show.php",
+    "view": "livewire.project.service.volume-backup.show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ConfigurationChecker",
+    "file": "app/Livewire/Project/Shared/ConfigurationChecker.php",
+    "view": "livewire.project.shared.configuration-checker",
+    "actions": [
+      "configurationChanged"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Danger",
+    "file": "app/Livewire/Project/Shared/Danger.php",
+    "view": null,
+    "actions": [
+      "delete",
+      "flush"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Destination",
+    "file": "app/Livewire/Project/Shared/Destination.php",
+    "view": null,
+    "actions": [
+      "loadData",
+      "stop",
+      "redeploy",
+      "promote",
+      "refreshServers",
+      "addServer",
+      "removeServer"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\EnvironmentVariable\\Add",
+    "file": "app/Livewire/Project/Shared/EnvironmentVariable/Add.php",
+    "view": null,
+    "actions": [
+      "submit",
+      "clear"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\EnvironmentVariable\\All",
+    "file": "app/Livewire/Project/Shared/EnvironmentVariable/All.php",
+    "view": null,
+    "actions": [
+      "updatedPerPage",
+      "updatedSearch",
+      "focusComposeEnvironmentVariable",
+      "loadEnvironmentVariables",
+      "hasLogRedactionSetting",
+      "saveLogRedactionSetting",
+      "instantSave",
+      "saveCoolifyDefaultVariables",
+      "getEnvironmentVariablesProperty",
+      "getEnvironmentVariablesPreviewProperty",
+      "getHasEnvironmentVariablesProperty",
+      "getIsSearchActiveProperty",
+      "getHardcodedEnvironmentVariablesProperty",
+      "getHardcodedEnvironmentVariablesPreviewProperty",
+      "getEnvironmentVariableRowsProperty",
+      "getEnvironmentVariablePageRowsProperty",
+      "getEnvironmentVariableRowCountProperty",
+      "getEnvironmentVariableLastPageProperty",
+      "getCurrentEnvironmentVariablePageProperty",
+      "setEnvironmentFilter",
+      "toggleVariableFilter",
+      "setTableSort",
+      "toggleServiceFilter",
+      "clearFilters",
+      "getServiceFilterOptionsProperty",
+      "setEnvironmentVariablePage",
+      "previousEnvironmentVariablePage",
+      "nextEnvironmentVariablePage",
+      "getDevView",
+      "switch",
+      "submit",
+      "refreshEnvs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\EnvironmentVariable\\Show",
+    "file": "app/Livewire/Project/Shared/EnvironmentVariable/Show.php",
+    "view": null,
+    "actions": [
+      "getResourceProperty",
+      "refresh",
+      "loadValues",
+      "copyValue",
+      "checkEnvs",
+      "serialize",
+      "lock",
+      "instantSave",
+      "useComposeDefault",
+      "submit",
+      "connectLink",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\EnvironmentVariable\\ShowHardcoded",
+    "file": "app/Livewire/Project/Shared/EnvironmentVariable/ShowHardcoded.php",
+    "view": "livewire.project.shared.environment-variable.show-hardcoded",
+    "actions": [
+      "copyValue"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ExecuteContainerCommand",
+    "file": "app/Livewire/Project/Shared/ExecuteContainerCommand.php",
+    "view": "livewire.project.shared.execute-container-command",
+    "actions": [
+      "loadContainers",
+      "updatedSelectedContainer",
+      "connectToServer",
+      "connectToContainer"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\FileBrowser",
+    "file": "app/Livewire/Project/Shared/FileBrowser.php",
+    "view": "livewire.project.shared.file-browser",
+    "actions": [
+      "loadFiles",
+      "selectContainer",
+      "open",
+      "goTo",
+      "refresh",
+      "createDirectory",
+      "createFile",
+      "chmodEntry",
+      "renameEntry",
+      "deleteEntry",
+      "openEditor",
+      "saveEditor",
+      "closeEditor",
+      "_startUpload",
+      "uploadFile",
+      "download",
+      "checkDownloads",
+      "breadcrumbs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\GetLogs",
+    "file": "app/Livewire/Project/Shared/GetLogs.php",
+    "view": null,
+    "actions": [
+      "instantSave",
+      "toggleTimestamps",
+      "toggleStreamLogs",
+      "showAllLogs",
+      "getLogs",
+      "copyLogs",
+      "downloadAllLogs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\HealthChecks",
+    "file": "app/Livewire/Project/Shared/HealthChecks.php",
+    "view": "livewire.project.shared.health-checks",
+    "actions": [
+      "instantSave",
+      "submit",
+      "toggleHealthcheck"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Logs",
+    "file": "app/Livewire/Project/Shared/Logs.php",
+    "view": null,
+    "actions": [
+      "loadAllContainers",
+      "updatedPullRequestId",
+      "updatedService",
+      "syncLogSelection"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Maintenance",
+    "file": "app/Livewire/Project/Shared/Maintenance.php",
+    "view": "livewire.project.shared.maintenance",
+    "actions": [
+      "getIsSupportedProperty",
+      "toggleMaintenance",
+      "submit",
+      "resetMaintenancePage"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Metrics",
+    "file": "app/Livewire/Project/Shared/Metrics.php",
+    "view": "livewire.project.shared.metrics",
+    "actions": [
+      "loadData",
+      "setInterval",
+      "updatedInterval",
+      "updatedLive",
+      "pollData",
+      "pollSeconds"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ResourceDetails",
+    "file": "app/Livewire/Project/Shared/ResourceDetails.php",
+    "view": "livewire.project.shared.resource-details",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ResourceLimits",
+    "file": "app/Livewire/Project/Shared/ResourceLimits.php",
+    "view": null,
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ResourceOperations",
+    "file": "app/Livewire/Project/Shared/ResourceOperations.php",
+    "view": "livewire.project.shared.resource-operations",
+    "actions": [
+      "toggleVolumeCloning",
+      "toggleVolumeMigration",
+      "cloneTo",
+      "moveTo",
+      "migrateTo"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ResourceTrafficAnalytics",
+    "file": "app/Livewire/Project/Shared/ResourceTrafficAnalytics.php",
+    "view": "livewire.project.application.analytics",
+    "actions": [
+      "updatingChartId",
+      "setRange",
+      "updatedLive",
+      "loadData",
+      "errorRate",
+      "bandwidthBytes"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ScheduledTask\\Add",
+    "file": "app/Livewire/Project/Shared/ScheduledTask/Add.php",
+    "view": null,
+    "actions": [
+      "submit",
+      "clear"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ScheduledTask\\All",
+    "file": "app/Livewire/Project/Shared/ScheduledTask/All.php",
+    "view": null,
+    "actions": [
+      "openTask",
+      "closeTask",
+      "taskDeleted",
+      "refreshTasks"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ScheduledTask\\Executions",
+    "file": "app/Livewire/Project/Shared/ScheduledTask/Executions.php",
+    "view": null,
+    "actions": [
+      "task",
+      "refreshExecutions",
+      "selectTask",
+      "polling",
+      "loadMoreLogs",
+      "loadAllLogs",
+      "getLogLinesProperty",
+      "downloadLogs",
+      "canReadOutput",
+      "hasMoreLogs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\ScheduledTask\\Show",
+    "file": "app/Livewire/Project/Shared/ScheduledTask/Show.php",
+    "view": null,
+    "actions": [
+      "toggleEnabled",
+      "instantSave",
+      "submit",
+      "refreshTasks",
+      "delete",
+      "executeNow"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\SecretManagerLinks",
+    "file": "app/Livewire/Project/Shared/SecretManagerLinks.php",
+    "view": null,
+    "actions": [
+      "getSelectedTokenProperty",
+      "updatedIntegrationTokenUuid",
+      "saveSettings",
+      "removeSource",
+      "loadKeys",
+      "addReference",
+      "importAll",
+      "getFilteredKeysProperty"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Storages\\All",
+    "file": "app/Livewire/Project/Shared/Storages/All.php",
+    "view": "livewire.project.shared.storages.all",
+    "actions": [
+      "refreshList",
+      "submit",
+      "cancelRename",
+      "instantSave",
+      "updatedForms",
+      "delete",
+      "getStoragesProperty"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Storages\\VolumeBackups",
+    "file": "app/Livewire/Project/Shared/Storages/VolumeBackups.php",
+    "view": null,
+    "actions": [
+      "updatedPerPage",
+      "save",
+      "instantSave",
+      "updatedS3StorageIds",
+      "toggleS3",
+      "toggleEnabled",
+      "backupNow",
+      "delete",
+      "cleanupFailed",
+      "cleanupDeleted",
+      "retryRecovery",
+      "downloadBackup",
+      "deleteBackup"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Tags",
+    "file": "app/Livewire/Project/Shared/Tags.php",
+    "view": null,
+    "actions": [
+      "loadTags",
+      "submit",
+      "addTag",
+      "deleteTag",
+      "refresh"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Terminal",
+    "file": "app/Livewire/Project/Shared/Terminal.php",
+    "view": "livewire.project.shared.terminal",
+    "actions": [
+      "resolveMode",
+      "sendTerminalCommand",
+      "setMode",
+      "markTerminalConnected",
+      "markTerminalDisconnected",
+      "keepTerminalPageAlive"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Shared\\Webhooks",
+    "file": "app/Livewire/Project/Shared/Webhooks.php",
+    "view": null,
+    "actions": [
+      "canViewSecrets",
+      "submit",
+      "generateSecret"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Project\\Show",
+    "file": "app/Livewire/Project/Show.php",
+    "view": null,
+    "actions": [
+      "navigateToEnvironment"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\ApiTokens",
+    "file": "app/Livewire/Security/ApiTokens.php",
+    "view": null,
+    "actions": [
+      "scopeOptions",
+      "addNewToken",
+      "updateToken",
+      "setPaused",
+      "roll",
+      "revoke"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudInitScript\\Show",
+    "file": "app/Livewire/Security/CloudInitScript/Show.php",
+    "view": "livewire.security.cloud-init-script.show",
+    "actions": [
+      "save",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudInitScriptForm",
+    "file": "app/Livewire/Security/CloudInitScriptForm.php",
+    "view": "livewire.security.cloud-init-script-form",
+    "actions": [
+      "save"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudInitScripts",
+    "file": "app/Livewire/Security/CloudInitScripts.php",
+    "view": "livewire.security.cloud-init-scripts",
+    "actions": [
+      "loadScripts",
+      "deleteScript"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudProviderToken\\Show",
+    "file": "app/Livewire/Security/CloudProviderToken/Show.php",
+    "view": "livewire.security.cloud-provider-token.show",
+    "actions": [
+      "save",
+      "validateToken",
+      "delete",
+      "providerName"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudProviderTokenForm",
+    "file": "app/Livewire/Security/CloudProviderTokenForm.php",
+    "view": "livewire.security.cloud-provider-token-form",
+    "actions": [
+      "addToken"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudProviderTokens",
+    "file": "app/Livewire/Security/CloudProviderTokens.php",
+    "view": null,
+    "actions": [
+      "loadTokens",
+      "validateToken",
+      "deleteToken"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\CloudTokens",
+    "file": "app/Livewire/Security/CloudTokens.php",
+    "view": "livewire.security.cloud-tokens",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Security\\IntegrationTokenEditor",
+    "file": "app/Livewire/Security/IntegrationTokenEditor.php",
+    "view": "livewire.security.integration-token-editor",
+    "actions": [
+      "updatedCapabilities",
+      "save",
+      "delete",
+      "refreshZones"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\IntegrationTokenForm",
+    "file": "app/Livewire/Security/IntegrationTokenForm.php",
+    "view": "livewire.security.integration-token-form",
+    "actions": [
+      "updatedProvider",
+      "updatedCapabilities",
+      "addToken"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\IntegrationTokens",
+    "file": "app/Livewire/Security/IntegrationTokens.php",
+    "view": "livewire.security.integration-tokens",
+    "actions": [
+      "loadTokens",
+      "deleteToken"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\PrivateKey\\Create",
+    "file": "app/Livewire/Security/PrivateKey/Create.php",
+    "view": null,
+    "actions": [
+      "createPrivateKey"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\PrivateKey\\Index",
+    "file": "app/Livewire/Security/PrivateKey/Index.php",
+    "view": null,
+    "actions": [
+      "openEditor",
+      "closeEditor",
+      "refreshResources",
+      "generatePrivateKey",
+      "cleanupUnusedKeys"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\PrivateKey\\Rotate",
+    "file": "app/Livewire/Security/PrivateKey/Rotate.php",
+    "view": null,
+    "actions": [
+      "rotate"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Security\\PrivateKey\\Show",
+    "file": "app/Livewire/Security/PrivateKey/Show.php",
+    "view": null,
+    "actions": [
+      "delete",
+      "changePrivateKey",
+      "revealPrivateKey"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SelectTeam",
+    "file": "app/Livewire/SelectTeam.php",
+    "view": null,
+    "actions": [
+      "selectTeam"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Advanced",
+    "file": "app/Livewire/Server/Advanced.php",
+    "view": "livewire.server.advanced",
+    "actions": [
+      "instantSave",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Analytics\\Show",
+    "file": "app/Livewire/Server/Analytics/Show.php",
+    "view": "livewire.server.analytics.show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\CaCertificate\\Show",
+    "file": "app/Livewire/Server/CaCertificate/Show.php",
+    "view": "livewire.server.ca-certificate.show",
+    "actions": [
+      "loadCaCertificate",
+      "toggleCertificate",
+      "saveCaCertificate",
+      "regenerateCaCertificate"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Canvas",
+    "file": "app/Livewire/Server/Canvas.php",
+    "view": "livewire.server.canvas",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Charts",
+    "file": "app/Livewire/Server/Charts.php",
+    "view": null,
+    "actions": [
+      "saveMetricsSettings",
+      "toggleMetrics",
+      "loadData",
+      "setInterval",
+      "updatedInterval",
+      "updatedLive",
+      "pollData",
+      "pollSeconds"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\CloudProviderToken\\Show",
+    "file": "app/Livewire/Server/CloudProviderToken/Show.php",
+    "view": "livewire.server.cloud-provider-token.show",
+    "actions": [
+      "loadTokens",
+      "handleTokenAdded",
+      "setCloudProviderToken",
+      "validateToken"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\CloudflareTunnel",
+    "file": "app/Livewire/Server/CloudflareTunnel.php",
+    "view": null,
+    "actions": [
+      "selectAddedToken",
+      "refresh",
+      "toggleCloudflareTunnels",
+      "manualCloudflareConfig",
+      "automatedCloudflareConfig",
+      "updateCloudflareTunnel",
+      "apiCloudflareConfig",
+      "replaceDnsAndConfigure"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Create",
+    "file": "app/Livewire/Server/Create.php",
+    "view": "livewire.server.create",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\CreatePage",
+    "file": "app/Livewire/Server/CreatePage.php",
+    "view": "livewire.server.create-page",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Delete",
+    "file": "app/Livewire/Server/Delete.php",
+    "view": null,
+    "actions": [
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Destinations",
+    "file": "app/Livewire/Server/Destinations.php",
+    "view": "livewire.server.destinations",
+    "actions": [
+      "add",
+      "scan"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\DockerCleanup",
+    "file": "app/Livewire/Server/DockerCleanup.php",
+    "view": "livewire.server.docker-cleanup",
+    "actions": [
+      "isCleanupStale",
+      "lastExecutionTime",
+      "isSchedulerHealthy",
+      "instantSave",
+      "manualCleanup",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\DockerCleanupExecutions",
+    "file": "app/Livewire/Server/DockerCleanupExecutions.php",
+    "view": "livewire.server.docker-cleanup-executions",
+    "actions": [
+      "refreshExecutions",
+      "selectExecution",
+      "polling",
+      "loadMoreLogs",
+      "getLogLinesProperty",
+      "downloadLogs",
+      "hasMoreLogs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\DockerImages",
+    "file": "app/Livewire/Server/DockerImages.php",
+    "view": null,
+    "actions": [
+      "updatedSearch",
+      "updatedPerPage",
+      "setSort",
+      "load",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\DockerRegistries\\Login",
+    "file": "app/Livewire/Server/DockerRegistries/Login.php",
+    "view": null,
+    "actions": [
+      "updatedProvider",
+      "login"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\DockerRegistries\\ServerRegistries",
+    "file": "app/Livewire/Server/DockerRegistries/ServerRegistries.php",
+    "view": "livewire.server.docker-registries.server-registries-placeholder",
+    "actions": [
+      "loadRegistries",
+      "refreshAfterLogin",
+      "testLogin",
+      "logout"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\DockerRegistries",
+    "file": "app/Livewire/Server/DockerRegistries.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\GithubRunnerExecutions",
+    "file": "app/Livewire/Server/GithubRunnerExecutions.php",
+    "view": "livewire.server.github-runner-executions",
+    "actions": [
+      "executions",
+      "cancel"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\GithubRunners",
+    "file": "app/Livewire/Server/GithubRunners.php",
+    "view": "livewire.server.github-runners",
+    "actions": [
+      "githubApps",
+      "selectedApp",
+      "config",
+      "submit",
+      "toggleEnabled"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Index",
+    "file": "app/Livewire/Server/Index.php",
+    "view": "livewire.server.index",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\LogDrains",
+    "file": "app/Livewire/Server/LogDrains.php",
+    "view": "livewire.server.log-drains",
+    "actions": [
+      "customValidation",
+      "instantSave",
+      "toggleLogDrain",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Navbar",
+    "file": "app/Livewire/Server/Navbar.php",
+    "view": "livewire.server.navbar",
+    "actions": [
+      "loadProxyConfiguration",
+      "restart",
+      "checkProxy",
+      "startProxy",
+      "stop",
+      "checkProxyStatus",
+      "showNotification",
+      "refreshServer",
+      "refreshSentinelStatus",
+      "hideSentinelWarning",
+      "refreshAgentStatus",
+      "getHasTraefikOutdatedProperty",
+      "getHasPendingProxyConfigurationProperty"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\New\\ByDigitalOcean",
+    "file": "app/Livewire/Server/New/ByDigitalOcean.php",
+    "view": "livewire.server.new.by-digital-ocean",
+    "actions": [
+      "loadSavedCloudInitScripts",
+      "resetSelection",
+      "loadTokens",
+      "handleTokenAdded",
+      "handlePrivateKeyCreated",
+      "selectToken",
+      "nextStep",
+      "previousStep",
+      "loadDigitalOceanData",
+      "getAvailableSizesProperty",
+      "getAvailableImagesProperty",
+      "getSelectedDropletPriceProperty",
+      "updatedSelectedRegion",
+      "updatedSelectedSize",
+      "updatedSelectedCloudInitScriptId",
+      "updatedSaveCloudInitScript",
+      "showCloudInitScript",
+      "getAdvancedDigitalOceanOptionsSummaryProperty",
+      "clearCloudInitScript",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\New\\ByHetzner",
+    "file": "app/Livewire/Server/New/ByHetzner.php",
+    "view": "livewire.server.new.by-hetzner",
+    "actions": [
+      "loadSavedCloudInitScripts",
+      "resetSelection",
+      "loadTokens",
+      "handleTokenAdded",
+      "handlePrivateKeyCreated",
+      "selectToken",
+      "nextStep",
+      "previousStep",
+      "loadHetznerData",
+      "getAvailableServerTypesProperty",
+      "getAvailableImagesProperty",
+      "getAvailableNetworksProperty",
+      "getSelectedServerPriceProperty",
+      "getSelectedServerBackupSurchargeProperty",
+      "getAdvancedHetznerOptionsSummaryProperty",
+      "showCloudInitScript",
+      "updatedSelectedLocation",
+      "updatedSelectedServerType",
+      "updatedSelectedImage",
+      "updatedSelectedCloudInitScriptId",
+      "updatedSaveCloudInitScript",
+      "clearCloudInitScript",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\New\\ByHostinger",
+    "file": "app/Livewire/Server/New/ByHostinger.php",
+    "view": "livewire.server.new.by-hostinger",
+    "actions": [
+      "loadTokens",
+      "handleTokenAdded",
+      "handlePrivateKeyCreated",
+      "resetSelection",
+      "nextStep",
+      "loadHostingerData",
+      "updatedSelectedOsTemplateId",
+      "updatedSelectedAppTemplateId",
+      "getOsTemplatesProperty",
+      "getAppTemplatesProperty",
+      "getPriceOptionsProperty",
+      "getSelectedPriceProperty",
+      "priceLabel",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\New\\ByIp",
+    "file": "app/Livewire/Server/New/ByIp.php",
+    "view": null,
+    "actions": [
+      "setPrivateKey",
+      "generatePrivateKey",
+      "handlePrivateKeyCreated",
+      "instantSave",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\New\\ByVultr",
+    "file": "app/Livewire/Server/New/ByVultr.php",
+    "view": "livewire.server.new.by-vultr",
+    "actions": [
+      "loadTokens",
+      "loadSavedCloudInitScripts",
+      "resetSelection",
+      "handleTokenAdded",
+      "handlePrivateKeyCreated",
+      "selectToken",
+      "nextStep",
+      "previousStep",
+      "updatedSelectedRegion",
+      "updatedSelectedCloudInitScriptId",
+      "clearCloudInitScript",
+      "getAvailablePlansProperty",
+      "getSelectedServerPriceProperty",
+      "getAdvancedVultrOptionsSummaryProperty",
+      "loadVultrData",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\PrivateKey\\Show",
+    "file": "app/Livewire/Server/PrivateKey/Show.php",
+    "view": "livewire.server.private-key.show",
+    "actions": [
+      "setPrivateKey",
+      "generatePrivateKey",
+      "checkConnection"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\Certificates",
+    "file": "app/Livewire/Server/Proxy/Certificates.php",
+    "view": "livewire.server.proxy.certificates",
+    "actions": [
+      "loadTraefikCertificates",
+      "restoreTraefikAcmeBackup",
+      "deleteTraefikAcmeBackup",
+      "deleteTraefikCertificate",
+      "deleteUnusedTraefikCertificates"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\CertificatesShow",
+    "file": "app/Livewire/Server/Proxy/CertificatesShow.php",
+    "view": "livewire.server.proxy.certificates-show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\DynamicConfigurationNavbar",
+    "file": "app/Livewire/Server/Proxy/DynamicConfigurationNavbar.php",
+    "view": "livewire.server.proxy.dynamic-configuration-navbar",
+    "actions": [
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\DynamicConfigurations",
+    "file": "app/Livewire/Server/Proxy/DynamicConfigurations.php",
+    "view": "livewire.server.proxy.dynamic-configurations",
+    "actions": [
+      "initLoadDynamicConfigurations",
+      "loadDynamicConfigurations"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\Logs",
+    "file": "app/Livewire/Server/Proxy/Logs.php",
+    "view": "livewire.server.proxy.logs",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\NewDynamicConfiguration",
+    "file": "app/Livewire/Server/Proxy/NewDynamicConfiguration.php",
+    "view": "livewire.server.proxy.new-dynamic-configuration",
+    "actions": [
+      "addDynamicConfiguration"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy\\Show",
+    "file": "app/Livewire/Server/Proxy/Show.php",
+    "view": "livewire.server.proxy.show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Proxy",
+    "file": "app/Livewire/Server/Proxy.php",
+    "view": null,
+    "actions": [
+      "getConfigurationFilePathProperty",
+      "changeProxy",
+      "selectProxy",
+      "instantSave",
+      "instantSaveRedirect",
+      "resetCustomErrorPage",
+      "submit",
+      "resetProxyConfiguration",
+      "loadProxyConfiguration",
+      "getTraefikVersionForWarningProperty",
+      "getOutdatedCaddyImageProperty",
+      "getLatestTraefikVersionProperty",
+      "getIsTraefikOutdatedProperty",
+      "getNewerTraefikBranchAvailableProperty",
+      "getLatestNewerTraefikVersionProperty"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Registries",
+    "file": "app/Livewire/Server/Registries.php",
+    "view": "livewire.server.registries",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Resources",
+    "file": "app/Livewire/Server/Resources.php",
+    "view": null,
+    "actions": [
+      "updatedSearch",
+      "updatedPerPage",
+      "setSort",
+      "startUnmanaged",
+      "restartUnmanaged",
+      "stopUnmanaged",
+      "refreshStatus",
+      "loadManagedContainers",
+      "loadUnmanagedContainers"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Security\\HostKey",
+    "file": "app/Livewire/Server/Security/HostKey.php",
+    "view": null,
+    "actions": [
+      "trustPendingKey",
+      "resetHostKey",
+      "setHostKeyCheckDisabled",
+      "setHostKeyCheckMode"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Security\\HostVulnerabilities",
+    "file": "app/Livewire/Server/Security/HostVulnerabilities.php",
+    "view": null,
+    "actions": [
+      "sortFindings",
+      "updatedShowOtherKernels",
+      "updatedSearch",
+      "updatedPerPage",
+      "loadResult",
+      "scanFinished",
+      "scanHostPackages",
+      "updateVulnerablePackage",
+      "copyList",
+      "downloadList"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Security\\Index",
+    "file": "app/Livewire/Server/Security/Index.php",
+    "view": "livewire.server.security.index",
+    "actions": [
+      "waitForConnectionCheck",
+      "pollConnectionCheck"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Security\\Patches",
+    "file": "app/Livewire/Server/Security/Patches.php",
+    "view": null,
+    "actions": [
+      "updatedSearch",
+      "updatedPerPage",
+      "loadResult",
+      "toggleAllPackages",
+      "updateSelectedPackages",
+      "patchCheckFinished",
+      "checkForUpdates",
+      "updateAllPackages",
+      "updatePackage",
+      "submit",
+      "toggleAutomaticSecurityUpdates",
+      "sendTestEmail"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Security\\TerminalAccess",
+    "file": "app/Livewire/Server/Security/TerminalAccess.php",
+    "view": "livewire.server.security.terminal-access",
+    "actions": [
+      "toggleTerminal"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Sentinel\\Logs",
+    "file": "app/Livewire/Server/Sentinel/Logs.php",
+    "view": "livewire.server.sentinel.logs",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Sentinel\\Show",
+    "file": "app/Livewire/Server/Sentinel/Show.php",
+    "view": "livewire.server.sentinel.show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Server\\Sentinel",
+    "file": "app/Livewire/Server/Sentinel.php",
+    "view": "livewire.server.sentinel",
+    "actions": [
+      "handleSentinelRestarted",
+      "handleSentinelSynchronized",
+      "refreshSentinelStatus",
+      "restartSentinel",
+      "regenerateSentinelToken",
+      "restoreDefaultConfiguration",
+      "submit",
+      "instantSave",
+      "isPushUrlInsecure"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Show",
+    "file": "app/Livewire/Server/Show.php",
+    "view": "livewire.server.show",
+    "actions": [
+      "timezones",
+      "refresh",
+      "handleSentinelRestarted",
+      "validateServer",
+      "enableManagement",
+      "checkLocalhostConnection",
+      "restartSentinel",
+      "updatedIsSentinelDebugEnabled",
+      "updatedIsMetricsEnabled",
+      "requestServerRoleChange",
+      "confirmServerRoleChange",
+      "regenerateSentinelToken",
+      "instantSave",
+      "checkHetznerServerStatus",
+      "checkVultrInstanceStatus",
+      "checkDigitalOceanDropletStatus",
+      "checkHostingerVirtualMachineStatus",
+      "handleServerValidated",
+      "startHetznerServer",
+      "startVultrInstance",
+      "startDigitalOceanDroplet",
+      "startHostingerVirtualMachine",
+      "refreshServerMetadata",
+      "submit",
+      "loadHetznerTokens",
+      "loadVultrTokens",
+      "loadDigitalOceanTokens",
+      "loadHostingerTokens",
+      "limaStartCommand",
+      "searchHetznerServer",
+      "searchHetznerServerById",
+      "linkToHetzner",
+      "searchDigitalOceanDroplet",
+      "searchDigitalOceanDropletById",
+      "linkToDigitalOcean",
+      "searchHostingerVirtualMachine",
+      "searchHostingerVirtualMachineById",
+      "linkToHostinger",
+      "searchVultrInstance",
+      "searchVultrInstanceById",
+      "linkToVultr"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Swarm",
+    "file": "app/Livewire/Server/Swarm.php",
+    "view": "livewire.server.swarm",
+    "actions": [
+      "instantSave"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\SysboxStatus",
+    "file": "app/Livewire/Server/SysboxStatus.php",
+    "view": "livewire.server.sysbox-status-placeholder",
+    "actions": [
+      "checkSysbox",
+      "installSysbox"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\TrafficAnalyticsSettings",
+    "file": "app/Livewire/Server/TrafficAnalyticsSettings.php",
+    "view": null,
+    "actions": [
+      "toggleTrafficAnalytics",
+      "saveTrafficAnalyticsSettings"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\Transfer",
+    "file": "app/Livewire/Server/Transfer.php",
+    "view": "livewire.server.transfer",
+    "actions": [
+      "getIsLocalhostProperty",
+      "getMigrationProperty",
+      "getPostTransferChecklistProperty",
+      "getTargetServerUrlProperty",
+      "refreshMigration",
+      "migrateServer",
+      "transferBack"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\TransferFinish",
+    "file": "app/Livewire/Server/TransferFinish.php",
+    "view": null,
+    "actions": [
+      "reloadServer",
+      "handleTransferFinishChanged",
+      "refreshSteps",
+      "checkAllNow",
+      "checkStep",
+      "fixStep",
+      "markStepDone",
+      "finishTransfer"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Server\\ValidateAndInstall",
+    "file": "app/Livewire/Server/ValidateAndInstall.php",
+    "view": "livewire.server.validate-and-install",
+    "actions": [
+      "init",
+      "startValidatingAfterAsking",
+      "retry",
+      "validateConnection",
+      "validateOS",
+      "validatePrerequisites",
+      "validateDockerEngine",
+      "validateDockerVersion"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Settings\\Advanced",
+    "file": "app/Livewire/Settings/Advanced.php",
+    "view": "livewire.settings.advanced",
+    "actions": [
+      "submit",
+      "instantSave",
+      "clearDomainConnectPrivateKey"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Settings\\Index",
+    "file": "app/Livewire/Settings/Index.php",
+    "view": "livewire.settings.index",
+    "actions": [
+      "timezones",
+      "instantSave",
+      "confirmDomainUsage",
+      "submit",
+      "detectPublicIps"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Settings\\Updates",
+    "file": "app/Livewire/Settings/Updates.php",
+    "view": "livewire.settings.updates",
+    "actions": [
+      "instantSave",
+      "submit",
+      "checkManually"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SettingsBackup",
+    "file": "app/Livewire/SettingsBackup.php",
+    "view": null,
+    "actions": [
+      "addCoolifyDatabase",
+      "instantSave",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SettingsDropdown",
+    "file": "app/Livewire/SettingsDropdown.php",
+    "view": null,
+    "actions": [
+      "getUnreadCountProperty",
+      "getEntriesProperty",
+      "getCurrentVersionProperty",
+      "openWhatsNewModal",
+      "closeWhatsNewModal",
+      "markAsRead",
+      "markAllAsRead",
+      "manualFetchChangelog"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SettingsEmail",
+    "file": "app/Livewire/SettingsEmail.php",
+    "view": null,
+    "actions": [
+      "activeEmailProvider",
+      "submit",
+      "selectEmailProvider",
+      "toggleSmtp",
+      "toggleResend",
+      "submitSmtp",
+      "submitResend",
+      "sendTestEmail"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SettingsOauth",
+    "file": "app/Livewire/SettingsOauth.php",
+    "view": null,
+    "actions": [
+      "providerLabel",
+      "instantSave",
+      "toggleProvider",
+      "saveRegistrationPolicy",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Canvas",
+    "file": "app/Livewire/SharedVariables/Canvas.php",
+    "view": null,
+    "actions": [
+      "saveKey"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Environment\\Index",
+    "file": "app/Livewire/SharedVariables/Environment/Index.php",
+    "view": "livewire.shared-variables.environment.index",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Environment\\Show",
+    "file": "app/Livewire/SharedVariables/Environment/Show.php",
+    "view": "livewire.shared-variables.environment.show",
+    "actions": [
+      "saveKey",
+      "switch",
+      "getDevView",
+      "submit",
+      "refreshEnvs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Index",
+    "file": "app/Livewire/SharedVariables/Index.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Project\\Index",
+    "file": "app/Livewire/SharedVariables/Project/Index.php",
+    "view": "livewire.shared-variables.project.index",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Project\\Show",
+    "file": "app/Livewire/SharedVariables/Project/Show.php",
+    "view": "livewire.shared-variables.project.show",
+    "actions": [
+      "saveKey",
+      "switch",
+      "getDevView",
+      "submit",
+      "refreshEnvs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Server\\Index",
+    "file": "app/Livewire/SharedVariables/Server/Index.php",
+    "view": "livewire.shared-variables.server.index",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Server\\Show",
+    "file": "app/Livewire/SharedVariables/Server/Show.php",
+    "view": "livewire.shared-variables.server.show",
+    "actions": [
+      "saveKey",
+      "switch",
+      "getDevView",
+      "submit",
+      "refreshEnvs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\SharedVariables\\Team\\Index",
+    "file": "app/Livewire/SharedVariables/Team/Index.php",
+    "view": "livewire.shared-variables.team.index",
+    "actions": [
+      "saveKey",
+      "switch",
+      "getDevView",
+      "submit",
+      "refreshEnvs"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Source\\Gitea\\Change",
+    "file": "app/Livewire/Source/Gitea/Change.php",
+    "view": null,
+    "actions": [
+      "updatingHtmlUrl",
+      "updatedHtmlUrl",
+      "updatedWebhookEndpoint",
+      "updatedUseCustomWebhookEndpoint",
+      "updatedCustomWebhookEndpoint",
+      "refreshRedirectUri",
+      "resolvePublicBaseUrl",
+      "submit",
+      "instantSave",
+      "testConnection",
+      "delete",
+      "getOAuthUrl"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Source\\Gitea\\Create",
+    "file": "app/Livewire/Source/Gitea/Create.php",
+    "view": null,
+    "actions": [
+      "selectProvider",
+      "updatingHtmlUrl",
+      "updatedHtmlUrl",
+      "createGiteaApp"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Source\\Github\\Change",
+    "file": "app/Livewire/Source/Github/Change.php",
+    "view": "livewire.source.github.change",
+    "actions": [
+      "updatingHtmlUrl",
+      "updatedHtmlUrl",
+      "checkPermissions",
+      "testConnection",
+      "hasPublicWebhookEndpoint",
+      "getGithubAppNameUpdatePath",
+      "updateGithubAppName",
+      "submit",
+      "createGithubAppManually",
+      "instantSave",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Source\\Github\\Create",
+    "file": "app/Livewire/Source/Github/Create.php",
+    "view": null,
+    "actions": [
+      "updatingHtmlUrl",
+      "updatedHtmlUrl",
+      "createGitHubApp"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Source\\Gitlab\\Change",
+    "file": "app/Livewire/Source/Gitlab/Change.php",
+    "view": null,
+    "actions": [
+      "updatingHtmlUrl",
+      "updatedHtmlUrl",
+      "updatedWebhookEndpoint",
+      "updatedUseCustomWebhookEndpoint",
+      "updatedCustomWebhookEndpoint",
+      "refreshRedirectUri",
+      "resolvePublicBaseUrl",
+      "submit",
+      "instantSave",
+      "testConnection",
+      "delete",
+      "getOAuthUrl"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Source\\Gitlab\\Create",
+    "file": "app/Livewire/Source/Gitlab/Create.php",
+    "view": null,
+    "actions": [
+      "updatingHtmlUrl",
+      "updatedHtmlUrl",
+      "createGitLabApp"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\StarToggle",
+    "file": "app/Livewire/StarToggle.php",
+    "view": "livewire.star-toggle",
+    "actions": [
+      "toggle",
+      "syncStar"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Storage\\Create",
+    "file": "app/Livewire/Storage/Create.php",
+    "view": null,
+    "actions": [
+      "submit",
+      "storageType",
+      "updatedType",
+      "updatedEndpointParts",
+      "updatedUsePathStyleEndpoint"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Storage\\Form",
+    "file": "app/Livewire/Storage/Form.php",
+    "view": null,
+    "actions": [
+      "testConnection",
+      "submit",
+      "resetHostKey",
+      "updatedEndpointParts",
+      "updatedUsePathStyleEndpoint"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Storage\\Index",
+    "file": "app/Livewire/Storage/Index.php",
+    "view": "livewire.storage.index",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Storage\\Resources",
+    "file": "app/Livewire/Storage/Resources.php",
+    "view": null,
+    "actions": [
+      "disableS3",
+      "moveBackup",
+      "disableVolumeS3",
+      "moveVolumeBackup"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Storage\\Show",
+    "file": "app/Livewire/Storage/Show.php",
+    "view": "livewire.storage.show",
+    "actions": [
+      "delete",
+      "refreshStorageStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Subscription\\Actions",
+    "file": "app/Livewire/Subscription/Actions.php",
+    "view": null,
+    "actions": [
+      "loadPricePreview",
+      "updateQuantity",
+      "loadRefundEligibility",
+      "stripeCustomerPortal",
+      "refundSubscription",
+      "cancelImmediately",
+      "cancelAtPeriodEnd",
+      "resumeSubscription"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Subscription\\Index",
+    "file": "app/Livewire/Subscription/Index.php",
+    "view": "livewire.subscription.index",
+    "actions": [
+      "stripeCustomerPortal",
+      "getStripeStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Subscription\\PricingPlans",
+    "file": "app/Livewire/Subscription/PricingPlans.php",
+    "view": "livewire.subscription.pricing-plans",
+    "actions": [
+      "subscribeStripe"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Subscription\\Show",
+    "file": "app/Livewire/Subscription/Show.php",
+    "view": "livewire.subscription.show",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\SwitchTeam",
+    "file": "app/Livewire/SwitchTeam.php",
+    "view": null,
+    "actions": [
+      "updatedSelectedTeamId",
+      "switch_to"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Tags\\Canvas",
+    "file": "app/Livewire/Tags/Canvas.php",
+    "view": "livewire.tags.canvas",
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Tags\\Show",
+    "file": "app/Livewire/Tags/Show.php",
+    "view": null,
+    "actions": [
+      "getDeployments",
+      "setDeploymentSort",
+      "redeployAll",
+      "openConnectResources",
+      "toggleResource",
+      "deleteTag"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\AdminView",
+    "file": "app/Livewire/Team/AdminView.php",
+    "view": null,
+    "actions": [
+      "updatedSearch",
+      "updatedTeamFilter",
+      "updatedSort",
+      "updatedPerPage",
+      "submitSearch",
+      "delete"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\AuditLog",
+    "file": "app/Livewire/Team/AuditLog.php",
+    "view": null,
+    "actions": [
+      "updatedSearch",
+      "updatedAction",
+      "updatedSource",
+      "setSort",
+      "updatedPerPage"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\Create",
+    "file": "app/Livewire/Team/Create.php",
+    "view": null,
+    "actions": [
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\DangerZone",
+    "file": "app/Livewire/Team/DangerZone.php",
+    "view": "livewire.team.danger-zone",
+    "actions": [
+      "delete",
+      "refreshResources"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\Index",
+    "file": "app/Livewire/Team/Index.php",
+    "view": "livewire.team.index",
+    "actions": [
+      "uploadAvatar",
+      "removeAvatar",
+      "submit"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\Invitations",
+    "file": "app/Livewire/Team/Invitations.php",
+    "view": null,
+    "actions": [
+      "deleteInvitation",
+      "setSort",
+      "refreshInvitations"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\InviteLink",
+    "file": "app/Livewire/Team/InviteLink.php",
+    "view": null,
+    "actions": [
+      "setGrants",
+      "viaEmail",
+      "viaLink"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\Member\\Access",
+    "file": "app/Livewire/Team/Member/Access.php",
+    "view": null,
+    "actions": [
+      "openFor",
+      "openForInvitation",
+      "save",
+      "scopeOptions"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Team\\Member\\Index",
+    "file": "app/Livewire/Team/Member/Index.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Team\\Member",
+    "file": "app/Livewire/Team/Member.php",
+    "view": null,
+    "actions": [
+      "makeAdmin",
+      "makeOwner",
+      "makeReadonly",
+      "remove"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\Terminal\\Index",
+    "file": "app/Livewire/Terminal/Index.php",
+    "view": "livewire.terminal.index",
+    "actions": [
+      "loadContainers",
+      "updatedSelectedUuid",
+      "connectToContainer"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\TwoFactorRequired",
+    "file": "app/Livewire/TwoFactorRequired.php",
+    "view": null,
+    "actions": []
+  },
+  {
+    "class": "App\\Livewire\\Upgrade",
+    "file": "app/Livewire/Upgrade.php",
+    "view": null,
+    "actions": [
+      "checkUpdate",
+      "upgrade",
+      "getUpgradeStatus"
+    ]
+  },
+  {
+    "class": "App\\Livewire\\VerifyEmail",
+    "file": "app/Livewire/VerifyEmail.php",
+    "view": "livewire.verify-email",
+    "actions": [
+      "again"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+---
+description: Vespra fork map — read VESPRA.md before changing Coolify
+alwaysApply: true
+---
+
+# Vespra fork
+
+- Start at `VESPRA.md` and `docs/vespra/`.
+- Pin claims to commit `3d00c4a8e9f1c7c64412f47bf504544a97a142d8` unless Austin moves the pin.
+- Prefer new files under `docs/vespra/` over editing upstream sources for documentation.
+- Keep `LICENSE` (Apache-2.0). Never commit `.env`, keys, or tokens.
+- Do not push to `coollabsio/coolify`. Work on `vespracompany/coolify`.
