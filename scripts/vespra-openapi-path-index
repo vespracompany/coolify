@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Regenerate docs/vespra/contracts/openapi-path-index.json from openapi.yaml
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+python3 - <<'PY'
+import re, json, pathlib
+text = pathlib.Path("openapi.yaml").read_text(errors="replace")
+paths = []
+in_paths = False
+current = None
+methods = []
+for line in text.splitlines():
+    if line.startswith("paths:"):
+        in_paths = True
+        continue
+    if not in_paths:
+        continue
+    if line and not line.startswith(" ") and not line.startswith("\t"):
+        break
+    m = re.match(r"^  (/[^:]+):", line)
+    if m:
+        if current is not None:
+            paths.append({"path": current, "methods": methods})
+        current = m.group(1)
+        methods = []
+        continue
+    m2 = re.match(r"^    (get|post|put|patch|delete|head|options):", line)
+    if m2 and current is not None:
+        methods.append(m2.group(1).upper())
+if current is not None:
+    paths.append({"path": current, "methods": methods})
+out_dir = pathlib.Path("docs/vespra/contracts")
+out_dir.mkdir(parents=True, exist_ok=True)
+payload = {
+    "source": "openapi.yaml",
+    "note": "Path index for greenfield contract harness; regenerate with scripts/vespra-openapi-path-index",
+    "count": len(paths),
+    "paths": paths,
+}
+(out_dir / "openapi-path-index.json").write_text(json.dumps(payload, indent=2) + "\n")
+print(f"wrote {len(paths)} paths -> docs/vespra/contracts/openapi-path-index.json")
+PY

@@ -1,0 +1,73 @@
+# Minimum Coolify oracle surfaces for greenfield importer + contract tests.
+# Source of truth for behavior remains openapi.yaml + Feature/e2e API tests.
+# See docs/vespra/17-oracle-contracts.md
+
+version: 1
+oracle_repo: vespracompany/vespra-devops
+openapi: openapi.yaml
+
+surfaces:
+  - id: auth
+    summary: Sanctum personal access tokens
+    abilities: [read, write, deploy, root, sensitive]
+    paths:
+      - /teams
+      - /teams/current/members
+
+  - id: tenancy
+    summary: Team-scoped resources; cross-team 404/403
+    notes: Never trust session team alone after a resource is loaded.
+
+  - id: servers
+    summary: CRUD, validate SSH, destinations, proxy type
+    paths:
+      - /servers
+      - /destinations
+
+  - id: projects
+    summary: Projects / environments hierarchy
+    paths:
+      - /projects
+
+  - id: applications
+    summary: Applications list/create + deploy queue semantics
+    paths:
+      - /applications
+      - /applications/public
+      - /applications/dockerfile
+      - /applications/dockerimage
+      - /deploy
+      - /deployments
+    parity_tests:
+      - tests/Feature/Api/VespraApplicationsListParityApiTest.php
+
+  - id: services
+    summary: One-click compose catalog as data
+    paths:
+      - /services
+    data: templates/compose
+
+  - id: databases
+    summary: Standalone database lifecycle
+    paths:
+      - /databases
+      - /databases/postgresql
+      - /databases/mysql
+      - /databases/mariadb
+      - /databases/mongodb
+      - /databases/redis
+      - /databases/keydb
+      - /databases/dragonfly
+      - /databases/clickhouse
+      - /databases/sqlite
+
+  - id: cloud_tokens
+    summary: Team cloud credentials (never return raw secrets)
+    paths:
+      - /cloud-tokens
+
+ui_parity: false
+notes: >
+  Greenfield React UI does not require Livewire parity. Contract tests hit
+  /api/v1 against a running oracle. Control plane lives in vespracompany/vespra-control-plane
+  (separate repo); frontend/vespra-control-plane in this fork is a transitional peel shell only.

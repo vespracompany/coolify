@@ -1,0 +1,723 @@
+{
+  "source": "openapi.yaml",
+  "note": "Path index for greenfield contract harness; regenerate with scripts/vespra-openapi-path-index",
+  "count": 78,
+  "paths": [
+    {
+      "path": "/applications",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/applications/public",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/applications/private-github-app",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/applications/private-gitea-app",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/applications/private-deploy-key",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/applications/dockerfile",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/applications/dockerimage",
+      "methods": [
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "GET",
+        "GET",
+        "POST",
+        "PATCH",
+        "PATCH",
+        "DELETE",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "GET",
+        "POST",
+        "PATCH",
+        "DELETE",
+        "GET",
+        "POST",
+        "DELETE",
+        "POST",
+        "GET",
+        "POST",
+        "GET",
+        "POST",
+        "DELETE"
+      ]
+    },
+    {
+      "path": "/audit-events",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/cloud-init-scripts",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/cloud-tokens",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "POST",
+        "POST",
+        "POST",
+        "GET"
+      ]
+    },
+    {
+      "path": "/databases",
+      "methods": [
+        "GET",
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/databases/postgresql",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/clickhouse",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/dragonfly",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/redis",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/keydb",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/mariadb",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/mysql",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/mongodb",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/databases/sqlite",
+      "methods": [
+        "POST",
+        "GET",
+        "DELETE",
+        "GET",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "GET",
+        "POST",
+        "PATCH",
+        "PATCH",
+        "DELETE",
+        "GET",
+        "POST",
+        "PATCH",
+        "DELETE",
+        "GET",
+        "POST",
+        "DELETE",
+        "POST"
+      ]
+    },
+    {
+      "path": "/deployments",
+      "methods": [
+        "GET",
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/deploy",
+      "methods": [
+        "POST",
+        "GET"
+      ]
+    },
+    {
+      "path": "/destinations",
+      "methods": [
+        "GET",
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/digitalocean/regions",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/digitalocean/sizes",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/digitalocean/images",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/digitalocean/ssh-keys",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/servers/digitalocean",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/dns/zones",
+      "methods": [
+        "GET",
+        "GET",
+        "POST",
+        "GET",
+        "POST",
+        "POST",
+        "POST",
+        "DELETE",
+        "DELETE"
+      ]
+    },
+    {
+      "path": "/gitea-apps",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/github-apps",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "GET",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/gitlab-apps",
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/hetzner/locations",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hetzner/server-types",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hetzner/images",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hetzner/ssh-keys",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hetzner/firewalls",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hetzner/networks",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/servers/hetzner",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/hostinger/data-centers",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hostinger/catalog",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hostinger/templates",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hostinger/ssh-keys",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/hostinger/post-install-scripts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/servers/hostinger",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/settings/email",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/security/integration-tokens",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "POST"
+      ]
+    },
+    {
+      "path": "/notifications/email",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/notifications/discord",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/notifications/slack",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/notifications/telegram",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/notifications/pushover",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/notifications/webhook",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/version",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/disable",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/mcp/enable",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/mcp/disable",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/health",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/projects",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/resources",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/s3-storages",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "POST",
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "POST",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "PATCH",
+        "GET",
+        "POST",
+        "POST"
+      ]
+    },
+    {
+      "path": "/security/keys",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "PATCH",
+        "POST",
+        "POST",
+        "GET",
+        "PATCH",
+        "POST",
+        "GET",
+        "GET",
+        "POST",
+        "POST",
+        "DELETE",
+        "GET",
+        "PATCH",
+        "GET",
+        "PATCH",
+        "GET",
+        "PATCH",
+        "PUT",
+        "POST",
+        "GET",
+        "PATCH",
+        "POST",
+        "GET"
+      ]
+    },
+    {
+      "path": "/servers/import/check",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/servers/import",
+      "methods": [
+        "POST",
+        "POST"
+      ]
+    },
+    {
+      "path": "/servers",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "GET",
+        "POST",
+        "POST",
+        "GET",
+        "GET",
+        "PATCH",
+        "GET",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "GET",
+        "GET",
+        "GET",
+        "PATCH",
+        "GET",
+        "POST",
+        "POST",
+        "POST"
+      ]
+    },
+    {
+      "path": "/services",
+      "methods": [
+        "GET",
+        "POST",
+        "GET",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "GET",
+        "POST",
+        "PATCH",
+        "PATCH",
+        "DELETE",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "POST",
+        "GET",
+        "POST",
+        "PATCH",
+        "DELETE",
+        "GET",
+        "POST",
+        "DELETE",
+        "POST"
+      ]
+    },
+    {
+      "path": "/team/envs",
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH",
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/tags",
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/teams",
+      "methods": [
+        "GET",
+        "GET",
+        "GET"
+      ]
+    },
+    {
+      "path": "/team",
+      "methods": [
+        "GET",
+        "PATCH"
+      ]
+    },
+    {
+      "path": "/team/members",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/teams/current/members",
+      "methods": [
+        "GET",
+        "PUT",
+        "DELETE",
+        "PUT",
+        "DELETE",
+        "PUT",
+        "DELETE",
+        "POST",
+        "POST",
+        "POST"
+      ]
+    },
+    {
+      "path": "/vulnerabilities",
+      "methods": [
+        "GET",
+        "GET",
+        "GET",
+        "GET"
+      ]
+    },
+    {
+      "path": "/vultr/regions",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/vultr/plans",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/vultr/os",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/vultr/ssh-keys",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/servers/vultr",
+      "methods": [
+        "POST"
+      ]
+    }
+  ]
+}
