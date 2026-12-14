@@ -37,8 +37,9 @@ return [
     ],
 
     'urls' => [
-        'docs' => 'https://coolify.io/docs',
-        'contact' => 'https://coolify.io/docs/contact',
+        // Vespra: override with DOCS_URL / CONTACT_URL. Defaults leave Coolify docs until Vespra docs are live.
+        'docs' => env('DOCS_URL', 'https://www.vespra.cloud/docs'),
+        'contact' => env('CONTACT_URL', 'https://www.vespra.cloud/docs/contact'),
     ],
 
     'services' => [

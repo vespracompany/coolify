@@ -13,6 +13,8 @@ surfaces:
     paths:
       - /teams
       - /teams/current/members
+    parity_tests:
+      - tests/Feature/Api/VespraTeamsListParityApiTest.php
 
   - id: tenancy
     summary: Team-scoped resources; cross-team 404/403
