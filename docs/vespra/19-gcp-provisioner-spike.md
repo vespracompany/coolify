@@ -36,3 +36,11 @@ CloudProvisioner
 ## Oracle note
 
 Existing Coolify cloud tokens (Hetzner/DO/…) remain as-is. GCP tokens land in greenfield first; optional later importer maps them into oracle `cloud-tokens` only if needed.
+
+## Bootstrap remote (human)
+
+Agents cannot create `vespracompany/vespra-control-plane` (GitHub App rate-limit / missing create). From a laptop logged in as vespracompany:
+
+```bash
+./scripts/vespra-bootstrap-control-plane-remote.sh docs/vespra/control-plane-scaffold
+```
