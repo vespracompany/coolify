@@ -1,6 +1,7 @@
-# Vespra Deploy — React control plane (shell)
+# Vespra Deploy — React control plane (transitional shell)
 
-Batch D peel: Applications list against Coolify `GET /api/v1/applications`.
+**Canonical greenfield:** `vespracompany/vespra-control-plane` (Go API + React).  
+This tree is a Batch D peel against Coolify oracle `GET /api/v1/applications` until that remote exists.
 
 ## Run
 
@@ -15,7 +16,8 @@ Set `VITE_COOLIFY_TOKEN` (Sanctum personal access token with `read`) and optiona
 ## Peel order
 
 1. Applications list (this shell)
-2. Application detail + Deploy
-3. Projects CRUD
+2. Application detail + Deploy — prefer the separate control-plane repo
+3. Projects CRUD — prefer the separate control-plane repo
 
-Jobs, SSH, and orchestration stay in Laravel.
+Oracle contracts: [`docs/vespra/17-oracle-contracts.md`](../../docs/vespra/17-oracle-contracts.md).  
+Jobs, SSH, and orchestration stay in Laravel on this fork.
