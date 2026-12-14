@@ -46,6 +46,7 @@ surfaces:
       - /deployments
     parity_tests:
       - tests/Feature/Api/VespraApplicationsListParityApiTest.php
+      - tests/Feature/Api/VespraDeploymentsListParityApiTest.php
 
   - id: services
     summary: One-click compose catalog as data
