@@ -239,12 +239,16 @@ class Advanced extends Component
             $this->authorize('update', $this->settings);
             $this->settings->is_registration_enabled = $this->is_registration_enabled;
             $this->settings->disable_registration_when_oauth_enabled = $this->disable_registration_when_oauth_enabled;
-            $this->settings->do_not_track = $this->do_not_track;
+            // Vespra: coollabs installation counting stays off permanently.
+            $this->settings->do_not_track = true;
+            $this->do_not_track = true;
             $this->settings->is_dns_validation_enabled = $this->is_dns_validation_enabled;
             $this->settings->custom_dns_servers = $this->custom_dns_servers;
             $this->settings->is_api_enabled = $this->is_api_enabled;
             $this->settings->allowed_ips = $this->allowed_ips;
-            $this->settings->is_sponsorship_popup_enabled = $this->is_sponsorship_popup_enabled;
+            // Vespra: no Coolify sponsorship reminders.
+            $this->settings->is_sponsorship_popup_enabled = false;
+            $this->is_sponsorship_popup_enabled = false;
             $this->settings->disable_two_step_confirmation = $this->disable_two_step_confirmation;
             $this->settings->is_passkey_enabled = $this->is_passkey_enabled;
             $this->settings->is_wire_navigate_enabled = $this->is_wire_navigate_enabled;

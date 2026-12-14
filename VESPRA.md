@@ -39,6 +39,7 @@ Open `http://localhost:8000` — `test@example.com` / `password`.
 | [docs/vespra/workloads/](docs/vespra/workloads/) | Declared staging workloads |
 | [frontend/vespra-control-plane/](frontend/vespra-control-plane/) | React control plane (Applications list) |
 | [docs/vespra/GLOSSARY.md](docs/vespra/GLOSSARY.md) | Terms |
+| [docs/vespra/10-telemetry-strip.md](docs/vespra/10-telemetry-strip.md) | Coollabs phone-home / Plausible removed |
 | [docs/vespra/generated/](docs/vespra/generated/) | Tool dumps (routes, models, Livewire actions) |
 
 ## Top 10 files to read first
