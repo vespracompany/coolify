@@ -64,6 +64,8 @@ surfaces:
       - /databases/dragonfly
       - /databases/clickhouse
       - /databases/sqlite
+    parity_tests:
+      - tests/Feature/Api/VespraDatabasesListParityApiTest.php
 
   - id: cloud_tokens
     summary: Team cloud credentials (never return raw secrets)
