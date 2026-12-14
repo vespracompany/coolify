@@ -140,7 +140,7 @@
             @endif
         </span>
     @endauth
-    @if ((isDev() || instanceSettings()->is_sponsorship_popup_enabled) && ! isCloud())
+    @if (instanceSettings()->is_sponsorship_popup_enabled && ! isCloud())
         <span x-show="popups.sponsorship">
             <x-popup>
                 <x-slot:customActions>

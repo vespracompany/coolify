@@ -72,10 +72,7 @@ class Init extends Command
         $this->settings = instanceSettings();
         $this->servers = Server::all();
 
-        $do_not_track = data_get($this->settings, 'do_not_track', true);
-        if ($do_not_track == false) {
-            $this->sendAliveSignal();
-        }
+        // Vespra: never phone home to undead.coolify.io (coollabs telemetry).
         get_public_ips();
 
         try {
@@ -350,17 +347,6 @@ class Init extends Command
             } catch (\Throwable $e) {
                 echo "Error in restoring coolify db backup: {$e->getMessage()}\n";
             }
-        }
-    }
-
-    private function sendAliveSignal()
-    {
-        $id = config('app.id');
-        $version = config('constants.coolify.version');
-        try {
-            Http::get("https://undead.coolify.io/v4/alive?appId=$id&version=$version");
-        } catch (\Throwable $e) {
-            echo "Error in sending live signal: {$e->getMessage()}\n";
         }
     }
 
