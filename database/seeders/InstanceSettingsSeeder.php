@@ -15,13 +15,15 @@ class InstanceSettingsSeeder extends Seeder
     {
         InstanceSettings::create([
             'id' => 0,
-            'is_registration_enabled' => true,
+            // Vespra Deploy: closed registration by default (RootUserSeeder also enforces).
+            'is_registration_enabled' => false,
+            'instance_name' => 'Vespra Deploy',
             'is_api_enabled' => isDev(),
             'smtp_enabled' => true,
             'smtp_host' => 'coolify-mail',
             'smtp_port' => 1025,
             'smtp_from_address' => 'hi@localhost.com',
-            'smtp_from_name' => 'Coolify',
+            'smtp_from_name' => 'Vespra Deploy',
         ]);
         if (! isDev()) {
             try {

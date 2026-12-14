@@ -26,6 +26,10 @@ _volumes/
 psysh_history
 .psql_history
 _ide_helper.php
+# Nested frontend ignore (root ignores literal `.gitignore` paths elsewhere)
+/frontend/vespra-control-plane/node_modules/
+/frontend/vespra-control-plane/dist/
+/frontend/vespra-control-plane/tsconfig.tsbuildinfo
 .gitignore
 .phpstorm.meta.php
 _ide_helper_models.php

@@ -1,0 +1,18 @@
+# Declared staging workload — Postgres 15 (Coolify control-plane DB and/or app DB).
+# Pin digests before first staging deploy; placeholders are not production-ready.
+apiVersion: vespra.deploy/v1
+kind: Workload
+metadata:
+  name: staging-postgres
+  environment: staging
+spec:
+  engine: docker-compose # first target: Docker VPS
+  image:
+    repository: postgres
+    tag: "15-alpine"
+    digest: null # fill sha256:… before promote
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+    interval: 5s
+    retries: 10
+  notes: Keep Postgres 15; do not swap early (docs/vespra/04-seams.md). Prefer external volume / host outside ephemeral CF disk.
