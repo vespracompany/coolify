@@ -29,6 +29,7 @@ Open `http://localhost:8000` — `test@example.com` / `password`.
 | [docs/vespra/05-change-guide.md](docs/vespra/05-change-guide.md) | How to change fields, screens, API, templates |
 | [docs/vespra/06-security.md](docs/vespra/06-security.md) | Secrets, isolation, webhook review areas |
 | [docs/vespra/GLOSSARY.md](docs/vespra/GLOSSARY.md) | Terms |
+| [docs/vespra/10-telemetry-strip.md](docs/vespra/10-telemetry-strip.md) | Coollabs phone-home / Plausible removed |
 | [docs/vespra/generated/](docs/vespra/generated/) | Tool dumps (routes, models, Livewire actions) |
 
 ## Top 10 files to read first
