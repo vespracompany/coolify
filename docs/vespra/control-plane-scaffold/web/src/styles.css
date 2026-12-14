@@ -1,0 +1,45 @@
+:root {
+  --bg: #0f1412;
+  --fg: #e8efe9;
+  --accent: #3d9b6e;
+  --muted: #9aaca0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 0%, #1a2e24, transparent),
+    var(--bg);
+  color: var(--fg);
+}
+
+.shell {
+  max-width: 40rem;
+  padding: 4rem 1.5rem;
+}
+
+.brand {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.5rem;
+  color: var(--accent);
+}
+
+h1 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0 0 0.75rem;
+}
+
+.lede {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
