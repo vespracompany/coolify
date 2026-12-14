@@ -72,7 +72,7 @@ class Init extends Command
         $this->settings = instanceSettings();
         $this->servers = Server::all();
 
-        // Vespra: never phone home to undead.coolify.io (coollabs telemetry).
+        // Vespra: coollabs alive-ping / phone-home removed (see docs/vespra/15-telemetry-strip.md).
         get_public_ips();
 
         try {

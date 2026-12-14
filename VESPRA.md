@@ -40,6 +40,7 @@ Open `http://localhost:8000` — `test@example.com` / `password`.
 | [frontend/vespra-control-plane/](frontend/vespra-control-plane/) | React control plane (Applications list) |
 | [docs/vespra/GLOSSARY.md](docs/vespra/GLOSSARY.md) | Terms |
 | [docs/vespra/15-telemetry-strip.md](docs/vespra/15-telemetry-strip.md) | Coollabs phone-home / Plausible removed |
+| [docs/vespra/16-cdn-cutover.md](docs/vespra/16-cdn-cutover.md) | CDN/registry cutover plan + forbidden-host guard |
 | [docs/vespra/generated/](docs/vespra/generated/) | Tool dumps (routes, models, Livewire actions) |
 
 ## Top 10 files to read first
