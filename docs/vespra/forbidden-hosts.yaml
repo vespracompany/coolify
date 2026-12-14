@@ -1,0 +1,20 @@
+# Hosts that must not appear in Vespra runtime code paths.
+# Transition allowlist shrinks as CDN cutover lands (see 16-cdn-cutover.md).
+
+forbidden:
+  - undead.coolify.io
+  - analytics.coollabs.io
+
+# Matches under these roots are scanned by scripts/vespra-check-forbidden-hosts.
+scan_roots:
+  - app
+  - bootstrap
+  - resources/views
+  - resources/js
+  - config
+  - database/seeders
+
+# Allowed until Vespra CDN owns versions/templates/OG assets.
+# Remove a pattern only after the cutover step that replaces it.
+allowlist:
+  - cdn.coollabs.io

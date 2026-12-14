@@ -15,8 +15,9 @@ Vespra keeps Coolify as an oracle but does not phone home to coollabs.
 ## Kept on purpose
 
 - In-product **traffic analytics** (Sentinel / dashboard) — first-party product feature, not coollabs telemetry.
-- CDN update checks to `cdn.coollabs.io` — still used until Vespra hosts its own `versions.json` (Phase 1 cutover).
+- CDN update checks to `cdn.coollabs.io` — still used until Vespra hosts its own `versions.json` (see [16-cdn-cutover.md](./16-cdn-cutover.md)).
 
-## Tests
+## Tests / guards
 
-`tests/Feature/Telemetry/NoPhoneHomeTest.php`
+- `tests/Feature/Telemetry/NoPhoneHomeTest.php`
+- `scripts/vespra-check-forbidden-hosts` + [`forbidden-hosts.yaml`](./forbidden-hosts.yaml)

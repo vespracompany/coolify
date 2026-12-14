@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+# Fail if forbidden coollabs phone-home hosts appear in runtime trees.
+# Spec: docs/vespra/forbidden-hosts.yaml
+# Usage (repo root): ./scripts/vespra-check-forbidden-hosts
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+SPEC="$ROOT/docs/vespra/forbidden-hosts.yaml"
+if [[ ! -f "$SPEC" ]]; then
+  echo "missing $SPEC" >&2
+  exit 1
+fi
+
+section_values() {
+  local section="$1"
+  awk -v section="$section" '
+    $0 ~ "^" section ":" { in_section=1; next }
+    in_section && $0 ~ /^[^[:space:]#]/ { exit }
+    in_section && $0 ~ /^[[:space:]]*-[[:space:]]+/ {
+      sub(/^[[:space:]]*-[[:space:]]+/, "", $0)
+      print $0
+    }
+  ' "$SPEC"
+}
+
+mapfile -t FORBIDDEN < <(section_values forbidden)
+mapfile -t ROOTS < <(section_values scan_roots)
+
+if [[ ${#FORBIDDEN[@]} -eq 0 ]]; then
+  echo "no forbidden hosts in $SPEC" >&2
+  exit 1
+fi
+
+hits=0
+for host in "${FORBIDDEN[@]}"; do
+  for root in "${ROOTS[@]}"; do
+    [[ -d "$root" ]] || continue
+    if command -v rg >/dev/null 2>&1; then
+      if rg -n --fixed-strings --glob '!*.md' "$host" "$root"; then
+        hits=$((hits + 1))
+      fi
+    else
+      if grep -RInF --exclude='*.md' "$host" "$root"; then
+        hits=$((hits + 1))
+      fi
+    fi
+  done
+done
+
+if [[ "$hits" -gt 0 ]]; then
+  echo "vespra-check-forbidden-hosts: forbidden host hit(s) above" >&2
+  exit 1
+fi
+
+echo "vespra-check-forbidden-hosts: ok (scanned ${#FORBIDDEN[@]} host(s))"
+exit 0
