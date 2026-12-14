@@ -1,0 +1,18 @@
+# Declared staging workload — Valkey (Redis protocol) as cache/queue backend candidate.
+# Timing of redis:7-alpine → Valkey swap is an Austin decision (scorecard L1).
+apiVersion: vespra.deploy/v1
+kind: Workload
+metadata:
+  name: staging-valkey
+  environment: staging
+spec:
+  engine: docker-compose
+  image:
+    repository: valkey/valkey
+    tag: "8-alpine"
+    digest: null # fill sha256:… before promote
+  healthcheck:
+    test: ["CMD", "valkey-cli", "ping"]
+    interval: 5s
+    retries: 10
+  notes: Protocol-compatible with Laravel Redis clients; swap after first declared staging stack is healthy on Redis if needed.

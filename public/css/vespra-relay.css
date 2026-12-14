@@ -1,0 +1,27 @@
+/**
+ * Vespra Relay — thin branding overlay for Coolify fork.
+ * Additive tokens only; does not replace Coolify theme engine.
+ */
+:root {
+  --vespra-ink: #0b1220;
+  --vespra-fog: #e8eef7;
+  --vespra-signal: #2f6fed;
+  --vespra-signal-soft: #d7e4ff;
+  --vespra-accent: #0d9488;
+  --vespra-font-display: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --vespra-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html.vespra-relay .app-topbar-brand a span,
+html.vespra-relay .app-shell a[title="Coolify"] span {
+  font-family: var(--vespra-font-display);
+  letter-spacing: -0.02em;
+}
+
+html.vespra-relay {
+  --color-coolify: var(--vespra-signal);
+}
+
+html.vespra-relay .app-topbar {
+  border-bottom: 1px solid color-mix(in srgb, var(--vespra-signal) 12%, transparent);
+}

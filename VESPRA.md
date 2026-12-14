@@ -28,6 +28,16 @@ Open `http://localhost:8000` — `test@example.com` / `password`.
 | [docs/vespra/04-seams.md](docs/vespra/04-seams.md) | UI/API gaps, DB, peel plan, upstream hotspots |
 | [docs/vespra/05-change-guide.md](docs/vespra/05-change-guide.md) | How to change fields, screens, API, templates |
 | [docs/vespra/06-security.md](docs/vespra/06-security.md) | Secrets, isolation, webhook review areas |
+| [docs/vespra/07-change-scorecard.md](docs/vespra/07-change-scorecard.md) | Full change brainstorm scores + PR batches |
+| [docs/vespra/08-architecture-decision.md](docs/vespra/08-architecture-decision.md) | Modular monolith (not microservices) |
+| [docs/vespra/09-fork-hygiene.md](docs/vespra/09-fork-hygiene.md) | Upstream pin + sync cadence |
+| [docs/vespra/10-deploy-mechanics.md](docs/vespra/10-deploy-mechanics.md) | Digests, healthchecks, rollback, CI |
+| [docs/vespra/11-api-gap-tracker.md](docs/vespra/11-api-gap-tracker.md) | Seams gap status + Applications parity |
+| [docs/vespra/12-security-defaults.md](docs/vespra/12-security-defaults.md) | Registration-off and hardening defaults |
+| [docs/vespra/13-terminal-ws-contract.md](docs/vespra/13-terminal-ws-contract.md) | Terminal WS `:6002` contract |
+| [docs/vespra/14-react-control-plane.md](docs/vespra/14-react-control-plane.md) | React peel shell |
+| [docs/vespra/workloads/](docs/vespra/workloads/) | Declared staging workloads |
+| [frontend/vespra-control-plane/](frontend/vespra-control-plane/) | React control plane (Applications list) |
 | [docs/vespra/GLOSSARY.md](docs/vespra/GLOSSARY.md) | Terms |
 | [docs/vespra/generated/](docs/vespra/generated/) | Tool dumps (routes, models, Livewire actions) |
 

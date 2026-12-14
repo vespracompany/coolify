@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html data-theme="dark" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html class="vespra-relay" data-theme="dark" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <script data-navigate-once>
     // Immediate theme application - runs before any rendering
     (function () {
@@ -415,6 +415,8 @@
     <meta name="apple-mobile-web-app-title" content="Coolify" />
     <meta name="csrf-token" content="{{ csrf_token() }}">
     @vite(['resources/js/app.js', 'resources/css/app.css'])
+    {{-- Vespra Relay thin branding overlay (additive; see docs/vespra/07-change-scorecard.md) --}}
+    <link rel="stylesheet" href="{{ asset('css/vespra-relay.css') }}" />
     <script>
         // Update theme-color meta tag (non-critical, can run async)
         const isDark = document.documentElement.classList.contains('dark');

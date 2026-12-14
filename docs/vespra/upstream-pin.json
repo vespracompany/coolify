@@ -1,0 +1,8 @@
+{
+  "upstream": "coollabsio/coolify",
+  "fork": "vespracompany/coolify",
+  "pin_commit": "3d00c4a8e9f1c7c64412f47bf504544a97a142d8",
+  "pin_note": "Vespra map and Batch A–D baseline. Bump only with Austin approval and scorecard update.",
+  "sync_cadence": "weekly-or-pre-batch",
+  "license": "Apache-2.0"
+}

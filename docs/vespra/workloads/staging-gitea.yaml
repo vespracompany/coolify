@@ -1,0 +1,19 @@
+# Declared staging workload — Gitea (forge) for Vespra staging.
+apiVersion: vespra.deploy/v1
+kind: Workload
+metadata:
+  name: staging-gitea
+  environment: staging
+spec:
+  engine: docker-compose
+  image:
+    repository: gitea/gitea
+    tag: "1.22"
+    digest: null # fill sha256:… before promote
+  dependsOn:
+    - staging-postgres
+  healthcheck:
+    test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/api/healthz || exit 1"]
+    interval: 10s
+    retries: 12
+  notes: Separate DB from Coolify control-plane DB. Theme/API work lives in Gitea fork; Coolify only deploys the workload.
