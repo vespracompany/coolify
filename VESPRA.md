@@ -43,6 +43,7 @@ Open `http://localhost:8000` — `test@example.com` / `password`.
 | [docs/vespra/16-cdn-cutover.md](docs/vespra/16-cdn-cutover.md) | CDN/registry cutover plan + forbidden-host guard |
 | [docs/vespra/17-oracle-contracts.md](docs/vespra/17-oracle-contracts.md) | OpenAPI strangler surfaces + path index |
 | [docs/vespra/18-branding-pass.md](docs/vespra/18-branding-pass.md) | Oracle meta/footer branding defaults |
+| [docs/vespra/19-gcp-provisioner-spike.md](docs/vespra/19-gcp-provisioner-spike.md) | GCP CloudProvisioner spike (no apply) |
 | [docs/vespra/generated/](docs/vespra/generated/) | Tool dumps (routes, models, Livewire actions) |
 
 ## Top 10 files to read first
