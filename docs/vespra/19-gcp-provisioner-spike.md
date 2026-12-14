@@ -39,7 +39,7 @@ Existing Coolify cloud tokens (Hetzner/DO/…) remain as-is. GCP tokens land in 
 
 ## Bootstrap remote (human)
 
-Agents cannot create `vespracompany/vespra-control-plane` (GitHub App rate-limit / missing create). From a laptop logged in as vespracompany:
+Agents cannot create `Vespra-Company/vespra-control-plane` (GitHub App rate-limit / missing create). From a laptop logged in as vespracompany:
 
 ```bash
 ./scripts/vespra-bootstrap-control-plane-remote.sh docs/vespra/control-plane-scaffold

@@ -2,7 +2,7 @@
 
 ## Locked home
 
-Greenfield Go API + React SPA lives in **`vespracompany/vespra-control-plane`** (separate repo). This Coolify/`vespra-devops` fork stays the **oracle** — see [17-oracle-contracts.md](./17-oracle-contracts.md).
+Greenfield Go API + React SPA lives in **`Vespra-Company/vespra-control-plane`** (separate repo). This Coolify/`vespra-devops` fork stays the **oracle** — see [17-oracle-contracts.md](./17-oracle-contracts.md).
 
 ## Transitional peel shell (this fork)
 
@@ -17,3 +17,8 @@ Greenfield Go API + React SPA lives in **`vespracompany/vespra-control-plane`** 
 Auth: Sanctum bearer token (read). Dev proxy: Vite → Coolify `:8000`.
 
 Stay in Laravel (oracle): Jobs, SSH/Docker orchestration, Horizon, webhooks, encrypted casts, policies.
+
+## Remote (2026-12-14)
+
+Canonical greenfield repo: [`Vespra-Company/vespra-control-plane`](https://github.com/Vespra-Company/vespra-control-plane).  
+Oracle scaffold mirror remains at [`control-plane-scaffold/`](./control-plane-scaffold/) until the remote is the source of truth.

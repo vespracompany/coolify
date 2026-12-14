@@ -1,6 +1,6 @@
 # Vespra Deploy — React control plane (transitional shell)
 
-**Canonical greenfield:** `vespracompany/vespra-control-plane` (Go API + React).  
+**Canonical greenfield:** `Vespra-Company/vespra-control-plane` (Go API + React).  
 This tree is a Batch D peel against Coolify oracle `GET /api/v1/applications` until that remote exists.
 
 ## Run

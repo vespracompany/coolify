@@ -14,7 +14,7 @@ Coolify/`vespra-devops` is the **behavior oracle**. The greenfield Go control pl
 
 ## Greenfield harness (separate repo)
 
-Target: `vespracompany/vespra-control-plane` → `contracts/`  
+Target: `Vespra-Company/vespra-control-plane` → `contracts/`  
 
 1. Point `ORACLE_BASE_URL` at a running oracle (`APP_URL` + Sanctum token with `read`).  
 2. Assert status + schema for each path in `surfaces.yaml` (start with Applications + Servers).  

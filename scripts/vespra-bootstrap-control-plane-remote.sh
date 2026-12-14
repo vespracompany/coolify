@@ -2,7 +2,7 @@
 # Run on a machine authenticated as vespracompany (personal PAT with repo create).
 # Agents cannot create this remote (GitHub App: Rate Limit / no create).
 set -euo pipefail
-OWNER="${VESPRACOMPANY_OWNER:-vespracompany}"
+OWNER="${VESPRACOMPANY_OWNER:-Vespra-Company}"
 NAME="${VESPRACOMPANY_CP_REPO:-vespra-control-plane}"
 SRC="${1:-}"
 

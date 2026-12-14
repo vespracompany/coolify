@@ -30,4 +30,4 @@ cd api && go run ./cmd/api
 
 ## Status
 
-Phase 0 scaffold. GitHub remote: create `vespracompany/vespra-control-plane` when rate limits allow, then push this tree.
+Phase 0 scaffold. GitHub remote: create `Vespra-Company/vespra-control-plane` when rate limits allow, then push this tree.
