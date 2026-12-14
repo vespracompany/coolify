@@ -376,34 +376,35 @@
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#101010" id="theme-color-meta" />
     <meta name="color-scheme" content="dark light" />
-    <meta name="Description" content="Coolify: An open-source & self-hostable Heroku / Netlify / Vercel alternative" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@coolifyio" />
-    <meta name="twitter:title" content="Coolify" />
-    <meta name="twitter:description" content="An open-source & self-hostable Heroku / Netlify / Vercel alternative." />
-    <meta name="twitter:image" content="https://cdn.coollabs.io/og-images/coolify.png" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://coolify.io" />
-    <meta property="og:title" content="Coolify" />
-    <meta property="og:description" content="An open-source & self-hostable Heroku / Netlify / Vercel alternative." />
-    <meta property="og:site_name" content="Coolify" />
-    <meta property="og:image" content="https://cdn.coollabs.io/og-images/coolify.png" />
     @use('App\Models\InstanceSettings')
     @php
-
         $instanceSettings = instanceSettings();
-        $name = null;
-
+        $productName = 'Vespra Deploy';
         if ($instanceSettings) {
             $displayName = $instanceSettings->getTitleDisplayName();
-
             if (strlen($displayName) > 0) {
-                $name = $displayName . ' ';
+                $productName = $displayName;
             }
         }
+        $ogImage = asset('coolify-logo.svg');
+        $productDescription = 'Vespra DevOps: self-hostable PaaS for apps, databases, and one-click services on your servers.';
+        $documentTitle = isset($title) && strlen((string) $title) > 0
+            ? $productName.' '.$title
+            : $productName;
     @endphp
-    <title>{{ $name }}{{ $title ?? 'Coolify' }}</title>
+    <meta name="Description" content="{{ $productDescription }}" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ $productName }}" />
+    <meta name="twitter:description" content="{{ $productDescription }}" />
+    <meta name="twitter:image" content="{{ $ogImage }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{ config('app.url') }}" />
+    <meta property="og:title" content="{{ $productName }}" />
+    <meta property="og:description" content="{{ $productDescription }}" />
+    <meta property="og:site_name" content="{{ $productName }}" />
+    <meta property="og:image" content="{{ $ogImage }}" />
+    <title>{{ $documentTitle }}</title>
     @env('local')
         <link rel="icon" href="{{ asset('coolify-logo-dev-transparent.png') }}" type="image/png" />
     @else
@@ -412,7 +413,7 @@
     @endenv
     <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}" />
     <link rel="manifest" href="{{ asset('site.webmanifest') }}" />
-    <meta name="apple-mobile-web-app-title" content="Coolify" />
+    <meta name="apple-mobile-web-app-title" content="{{ $productName }}" />
     <meta name="csrf-token" content="{{ csrf_token() }}">
     @vite(['resources/js/app.js', 'resources/css/app.css'])
     {{-- Vespra Relay thin branding overlay (additive; see docs/vespra/07-change-scorecard.md) --}}
