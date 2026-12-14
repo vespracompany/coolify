@@ -10,7 +10,7 @@ Coolify/`vespra-devops` is the **behavior oracle**. The greenfield Go control pl
 | [`contracts/openapi-path-index.json`](./contracts/openapi-path-index.json) | Compact path/method index for harnesses |
 | [`contracts/surfaces.yaml`](./contracts/surfaces.yaml) | Minimum surfaces for importer + parity |
 | [`contracts/README.md`](./contracts/README.md) | How to regenerate / run checks |
-| `tests/Feature/Api/VespraApplicationsListParityApiTest.php` | First Applications list parity test |
+| `tests/Feature/Api/Vespra*ParityApiTest.php` | Oracle list/detail parity (apps, servers, projects, envs, …) |
 
 ## Greenfield harness (separate repo)
 

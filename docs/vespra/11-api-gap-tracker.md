@@ -5,6 +5,9 @@ Source: `04-seams.md` gap list. Close in peel order; prove Applications list fir
 | # | Gap | Status | Proof / contract |
 |---|-----|--------|------------------|
 | 0 | Applications list parity (auth + team scope) | **Done (test)** | `tests/Feature/Api/VespraApplicationsListParityApiTest.php` |
+| 0b | Application detail by UUID | **Done (test)** | `tests/Feature/Api/VespraApplicationDetailParityApiTest.php` |
+| 0c | Project environments list | **Done (test)** | `tests/Feature/Api/VespraEnvironmentsListParityApiTest.php` |
+| 0d | Cloud tokens list (admin + no raw secret) | **Done (test)** | `tests/Feature/Api/VespraCloudTokensListParityApiTest.php` |
 | 1 | Server validate + Docker install progress | Open | Livewire `ValidateAndInstall`; partial `/servers` |
 | 2 | Boarding / first-run wizard | Open | No public API |
 | 3 | Instance settings + self-upgrade | Open | Limited admin; not clean external API |

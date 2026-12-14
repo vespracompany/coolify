@@ -30,4 +30,12 @@ cd api && go run ./cmd/api
 
 ## Status
 
-Phase 0 scaffold. GitHub remote: create `Vespra-Company/vespra-control-plane` when rate limits allow, then push this tree.
+Phase 0 scaffold. Remote exists: [`Vespra-Company/vespra-control-plane`](https://github.com/Vespra-Company/vespra-control-plane) (private, empty until bootstrap).
+
+From a laptop authenticated to that org:
+
+```bash
+./scripts/vespra-bootstrap-control-plane-remote.sh docs/vespra/control-plane-scaffold
+```
+
+Cloud agents cannot push until the Cursor GitHub App is installed on `Vespra-Company` (or the App installation includes this repo).

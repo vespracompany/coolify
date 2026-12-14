@@ -32,13 +32,16 @@ surfaces:
     summary: Projects / environments hierarchy
     paths:
       - /projects
+      - /projects/{uuid}/environments
     parity_tests:
       - tests/Feature/Api/VespraProjectsListParityApiTest.php
+      - tests/Feature/Api/VespraEnvironmentsListParityApiTest.php
 
   - id: applications
     summary: Applications list/create + deploy queue semantics
     paths:
       - /applications
+      - /applications/{uuid}
       - /applications/public
       - /applications/dockerfile
       - /applications/dockerimage
@@ -46,6 +49,7 @@ surfaces:
       - /deployments
     parity_tests:
       - tests/Feature/Api/VespraApplicationsListParityApiTest.php
+      - tests/Feature/Api/VespraApplicationDetailParityApiTest.php
       - tests/Feature/Api/VespraDeploymentsListParityApiTest.php
 
   - id: services
@@ -76,9 +80,12 @@ surfaces:
     summary: Team cloud credentials (never return raw secrets)
     paths:
       - /cloud-tokens
+    parity_tests:
+      - tests/Feature/Api/VespraCloudTokensListParityApiTest.php
 
 ui_parity: false
 notes: >
   Greenfield React UI does not require Livewire parity. Contract tests hit
-  /api/v1 against a running oracle. Control plane lives in vespracompany/vespra-control-plane
-  (separate repo); frontend/vespra-control-plane in this fork is a transitional peel shell only.
+  /api/v1 against a running oracle. Control plane lives in
+  Vespra-Company/vespra-control-plane (separate repo); frontend/vespra-control-plane
+  in this fork is a transitional peel shell only.
