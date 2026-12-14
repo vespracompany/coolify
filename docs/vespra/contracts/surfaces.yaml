@@ -23,6 +23,8 @@ surfaces:
     paths:
       - /servers
       - /destinations
+    parity_tests:
+      - tests/Feature/Api/VespraServersListParityApiTest.php
 
   - id: projects
     summary: Projects / environments hierarchy
