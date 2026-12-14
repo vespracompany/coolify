@@ -50,6 +50,8 @@ surfaces:
     paths:
       - /services
     data: templates/compose
+    parity_tests:
+      - tests/Feature/Api/VespraServicesListParityApiTest.php
 
   - id: databases
     summary: Standalone database lifecycle
