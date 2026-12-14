@@ -30,6 +30,8 @@ surfaces:
     summary: Projects / environments hierarchy
     paths:
       - /projects
+    parity_tests:
+      - tests/Feature/Api/VespraProjectsListParityApiTest.php
 
   - id: applications
     summary: Applications list/create + deploy queue semantics
